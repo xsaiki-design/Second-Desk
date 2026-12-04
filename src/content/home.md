@@ -9,7 +9,7 @@ cards:
   - title: Start with an hour a week
     text: One regular hour, same time each week. That's your way in, not a cap. Add visits, classes or subjects whenever you and your teacher want to.
   - title: Training and support
-    text: Orientation and an intro session at the school get you ready. No teaching experience needed, just a willingness to help.
+    text: Orientation and an intro session at the school get you ready.
 statsHeading: So far
 statLabels:
   volunteersPlaced: TAs placed
