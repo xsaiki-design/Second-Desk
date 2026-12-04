@@ -1,118 +1,112 @@
 # Second Desk: building the two Microsoft Forms
 
-Two forms, each made **inside the organization it checks for**, so only the right people can open it:
+Both forms are open ("Anyone can respond"), so nobody has to sign in. Make them with a **club Microsoft account**, not a personal one, so they stay with the club.
 
-| Form | Made with | Who can open it | Word file for Quick Import |
-| --- | --- | --- | --- |
-| TA application | A UofT account (UTORid) | U of T students and staff | `volunteer-application-form.docx` |
-| Teacher request | A TDSB account | TDSB accounts | `teacher-request-form.docx` |
+The wording follows the [core pillar](../core-pillars.md): the weekly hour is a minimum, and the form invites TAs to come in more, teach across subjects and mentor students.
 
-Each takes about 15 minutes. Do the TA form first.
+For each form: go to **forms.office.com → Draft with Copilot**, paste the prompt, then go through the checks and settings by hand, since Copilot can't change settings. Or use **Quick import** with the Word file in this folder.
 
-There's also a **Google Forms version** of both (section 3), built automatically by a script. Google Forms can't require a UTORid or TDSB sign-in, so use it only as a backup or for testing; the Microsoft versions are the ones to link from the website.
+Before sharing either form, replace **[PLACEMENTS EMAIL]** everywhere with the club's email.
 
-Sources: the questions start from "Second Desk — Intake Forms (Draft)" in Drive, updated to the website (1 hour a week, the TA wording), with the chat, code of conduct and intro-call details from the Volunteer Operations Pack and Training Guide. Every question maps to a column in the Placement Tracker.
+---
 
-## 1. Build the TA application form (UofT account)
+## 1. TA application form
 
-1. Go to **forms.office.com** and sign in with your UTORid.
-2. Choose **Quick import** and upload `volunteer-application-form.docx`. Forms turns it into a draft: the title, 15 questions and their choices. Quick import is a best guess, so compare it against the table below. (No Quick import button? Choose **New Form** and add the questions by hand from the table below.)
-3. Click **Review questions**, then go down the table below and for each question:
-   - check the type (turn on **Multiple answers** and **Long answer** where it says so),
-   - switch on **Required** where it says Yes,
-   - for any text in the Subtitle column, open the question's **⋯** menu, choose **Subtitle**, and paste it in.
-4. Click under the title and paste the **form description** (below) into the description box.
-5. Open **⋯ → Settings**:
-   - **Who can fill out this form:** *Only people in my organization can respond*
-   - **Record name:** on (it saves the applicant's UofT name and email, so you don't need to ask)
-   - **One response per person:** on
-   - **Customize thank you message:** paste the thank-you message below
-   - **Get email notification of each response:** on
-6. Optional look: **Style** (or **Theme**) → custom colour **#1F3A5F** to match the website.
-7. Share editing with the exec who handle placements: **⋯ → Collaborate or Duplicate → Get a link to view and edit** (UofT accounts only). Responses live under **Responses → Open in Excel**.
-8. Click **Collect responses**, copy the link, and paste it into `volunteerFormUrl` in `src/config.ts`.
-9. **Test it:** open the link in a private window. It should ask for a UofT sign-in, and a personal Microsoft account should be refused.
+Word file for Quick import: `volunteer-application-form.docx`
 
-**Form description** (paste into the description under the title):
+**Paste into Copilot:**
 
-> Thanks for your interest in Second Desk! As a high school TA, you'll work alongside a teacher, become part of the school's teaching community, and help students learn. It starts with 1 hour a week at the same time each week, and you and your teacher can build from there. This form takes about 5 minutes. No teaching experience needed.
->
-> Privacy: Second Desk at U of T collects this information to match TAs with teachers at our partner TDSB high school and to contact you about your placement. It is seen only by Second Desk's President and Placement Coordinator, and the relevant details (names and schedules) are shared with the matched teacher or TA and the school. We don't share it with anyone else or use it for anything else. We keep it while you're part of the program and delete it within one year after you leave. To see, correct or delete your information, email [PLACEMENTS EMAIL].
+```
+Create a form titled "Become a high school TA: Second Desk at U of T" with this description:
 
-| # | Question | Type | Required | Subtitle (paste in) |
-| --- | --- | --- | --- | --- |
-| 1 | Full name | Text | Yes |  |
-| 2 | Preferred name (if different) | Text |  |  |
-| 3 | Phone number | Text |  | Only used to reach you about your placement. |
-| 4 | Program and year of study | Text | Yes | For example: Life Sciences, 2nd year |
-| 5 | Are you a member of Second Desk? | Choice | Yes |  |
-| 6 | Which day works best for your weekly hour? | Choice | Yes |  |
-| 7 | Morning or afternoon? | Choice | Yes |  |
-| 8 | Any other times you could come in, now or later in the term? | Text (Long answer on) |  | The weekly hour is your way in the door, not a cap. Extra visits are always arranged with your teacher. |
-| 9 | Which subjects are you comfortable helping with? | Choice (Multiple answers on) | Yes |  |
-| 10 | Do you have any tutoring, teaching or coaching experience, or experience working with… | Text (Long answer on) |  | Not required at all, but if you have some, we'd love to hear about it! |
-| 11 | Why would you like to be a high school TA? | Text (Long answer on) | Yes |  |
-| 12 | Do you already have a Level 3 Vulnerable Sector Check? | Choice | Yes | It's required by the TDSB. If you don't have one, we'll walk you through it. |
-| 13 | Before you start, you'll complete a Level 3 Vulnerable Sector Check, orientation, and… | Choice | Yes |  |
-| 14 | Can you commit to your weekly hour at the same time each week? | Choice | Yes | If your schedule changes, just let us know and we'll work it out. |
-| 15 | Anything else you'd like us to know? | Text (Long answer on) |  |  |
+"Thanks for your interest in Second Desk! As a high school TA, you'll be teaching and mentoring students, working with teachers and educators, and becoming part of the teaching community at John Polanyi Collegiate Institute. You'll start with 1 hour a week at the same time each week. That hour is a minimum, not a cap: it's designed to get you in the door and part of the school's educational community, and from there the schedule is yours. This form takes about 5 minutes. No teaching experience needed.
 
-**Thank-you message** (Settings → Customize thank you message):
+Privacy: Second Desk at U of T collects this information to match TAs with teachers at our partner TDSB high school and to contact you about your placement. It is seen only by Second Desk's President and Placement Coordinator, and the relevant details (names and schedules) are shared with the matched teacher or TA and the school. We don't share it with anyone else or use it for anything else. We keep it while you're part of the program and delete it within one year after you leave. To see, correct or delete your information, email [PLACEMENTS EMAIL]."
 
-> Thanks for applying to Second Desk! We review every application and will be in touch by email to set up a short, friendly chat, then walk you through your Vulnerable Sector Check and orientation. Questions? Email [PLACEMENTS EMAIL].
+Add these questions in this exact order, with these exact choices. Use the question types and required settings shown.
 
-## 2. Build the teacher request form (TDSB account)
+1. Full name (Text, required)
+2. Preferred name (if different) (Text, optional)
+3. UofT email (Text, required). Subtitle: "Your @mail.utoronto.ca address. We'll use it to contact you."
+4. Phone number (Text, optional). Subtitle: "Only used to reach you about your placement."
+5. Program and year of study (Text, required). Subtitle: "For example: Life Sciences, 2nd year"
+6. Are you a member of Second Desk? (Choice, required): Yes / Not yet, but I'll join
+7. When could you come in for your weekly hour? (Likert, required). Statements (rows): Monday / Tuesday / Wednesday / Thursday / Friday. Options (columns): Not available / Morning / Afternoon / Either. Subtitle: "Mark every day that could work. We'll choose one of them for your weekly hour, so the more days you mark, the easier it is to match you."
+8. How involved would you like to be? (Choice, required): I want to be a regular, so I'll come in as often as my schedule allows / I'd like to add extra visits when I can / I'll start with my weekly hour and build from there. Subtitle: "Your weekly hour is where you start, not where you stop. It's designed to get you in the door and part of the educational community at John Polanyi. Our best TAs get to know their teachers, reach out to set up extra visits, and come in on their own terms. The more you're around, the more students know they can count on you."
+9. Which subjects are you comfortable helping with? (Choice, multiple answers allowed, required): Math / Sciences (biology, chemistry, physics) / English / French / Social sciences (history, geography, civics) / Computer science / Arts / Other
+10. Do you have any tutoring, teaching or coaching experience, or experience working with teens? (Long answer, optional). Subtitle: "Not required at all, but if you have some, we'd love to hear about it!"
+11. Why would you like to be a high school TA? (Long answer, required)
+12. What's something in education you'd want to change for the better, or something you've seen work really well? (Long answer, required). Subtitle: "Pick whichever speaks to you: a problem you'd want to help solve, something that inspired you, or something you've seen work. It could be from a classroom, your own high school, or the system as a whole. Tell us why it matters to you and what you'd do or build on. There's no right answer, and a few sentences is plenty."
+13. Do you already have a Level 3 Vulnerable Sector Check? (Choice, required): Yes, and it's on file with the TDSB / Yes, but it isn't on file with the TDSB / No, not yet / Not sure. Subtitle: "It's required by the TDSB. If you don't have one, we'll walk you through it."
+14. Before you start, you'll complete a Level 3 Vulnerable Sector Check, orientation, and an intro session at the school, and sign the code of conduct at orientation. As a TA, you follow the teacher's lead, are never alone with a student, have no personal contact or social media with students, keep student information confidential, and tell the teacher right away if a student says something worrying. Do you agree? (Choice, required): I agree
+15. Can you commit to your weekly hour at the same time each week? (Choice, required): Yes. Subtitle: "If your schedule changes, just let us know and we'll work it out."
+16. Anything else you'd like us to know? (Long answer, optional)
+```
 
-Same steps, signed in with a TDSB account, uploading `teacher-request-form.docx`. Differences:
+**Check after Copilot drafts it:**
+- **Q7 is a Likert question.** If Copilot made it a plain choice question, delete it and add **+ Add new → ⌄ → Likert**, with the 5 days as statements and the 4 options as columns.
+- Q9 allows **multiple answers**. Q10, Q11, Q12 and Q16 have **Long answer** on.
+- **Required** is on for 1, 3, 5, 6, 7, 8, 9, 11, 12, 13, 14 and 15.
+- Every subtitle is there (question **⋯ → Subtitle**).
 
-- **Who can fill out this form:** *Only people in my organization can respond*. If that option is missing, this account can't restrict forms: ask a staff contact at the school to make it instead.
-- **One response per person:** **off**. Teachers send one response per class.
-- **Record name:** on.
-- **Sharing:** a TDSB form can only be shared with other TDSB accounts, so club exec at U of T can't open its responses directly. Whoever owns it copies new requests into the Placement Tracker, or turns on email notifications and forwards them.
-- Paste the link into `teacherFormUrl` in `src/config.ts` (`teacherFormProvider` stays `'Microsoft Forms'`).
-- **Test it** in a private window with a non-TDSB account: it should be refused. Note that "people in my organization" can include TDSB *students* as well as staff, which is why the form asks for course and period and the club reviews every request before matching.
+**Settings (⋯ → Settings):**
+- Who can fill out this form: **Anyone can respond**
+- Accept responses: **on**
+- Get email notification of each response: **on**
+- Customize thank you message:
+  > Thanks for applying to Second Desk! We review every application and will be in touch by email to set up a short, friendly chat, then walk you through your Vulnerable Sector Check and orientation. Questions? Email [PLACEMENTS EMAIL].
 
-**Form description** (paste into the description under the title):
+**Reading Q12:** strong answers name something specific, say who it affects, and suggest something concrete (or explain *why* something worked and how they'd build on it).
 
-> Thanks for welcoming a Second Desk TA into your classroom! Our TAs are U of T students who want to help your students learn and be part of your school's teaching community. You lead; they work alongside you. Please send one response per class you'd like help in. Every TA completes a Level 3 Vulnerable Sector Check (required by the TDSB), orientation, and an intro session at the school before starting.
->
-> Privacy: Second Desk at U of T collects this information to match TAs with teachers at our partner TDSB high school and to contact you about your placement. It is seen only by Second Desk's President and Placement Coordinator, and the relevant details (names and schedules) are shared with the matched teacher or TA and the school. We don't share it with anyone else or use it for anything else. We keep it while you're part of the program and delete it within one year after you leave. To see, correct or delete your information, email [PLACEMENTS EMAIL].
+**For the short chat:** check the UofT email, and ask: *"Say your teacher mentions a review session on a day you're free. What would you do?"*
 
-| # | Question | Type | Required | Subtitle (paste in) |
-| --- | --- | --- | --- | --- |
-| 1 | Your name | Text | Yes |  |
-| 2 | Your TDSB email | Text | Yes |  |
-| 3 | Course code and name | Text | Yes | For example: MPM2D, Grade 10 Math |
-| 4 | Which day(s) does this class run? | Choice (Multiple answers on) | Yes |  |
-| 5 | Period | Choice | Yes |  |
-| 6 | How many TAs would be helpful in this class? | Choice | Yes |  |
-| 7 | What would you most like help with? | Choice (Multiple answers on) | Yes |  |
-| 8 | Subject background you'd prefer your TA to have (optional) | Text |  |  |
-| 9 | Anything your TA should know about this class? | Text (Long answer on) |  | For example: what you're working on this term, classroom routines, or how you like TAs to circulate. |
-| 10 | Beyond their weekly hour, would you welcome your TA dropping in at other times? | Choice | Yes | TAs arrange any extra visits with you directly. |
-| 11 | Best way to reach you, for the introduction or if your TA is running late | Text |  | We'll introduce you to your TA by email, with an optional short call. |
+---
 
-**Thank-you message** (Settings → Customize thank you message):
+## 2. Teacher request form
 
-> Thank you! We've received your request. Once we've matched a TA to your class, we'll introduce you by email before their first visit. Questions? Email [PLACEMENTS EMAIL].
+Word file for Quick import: `teacher-request-form.docx`
 
-## 3. Google Forms version (backup)
+**Paste into Copilot:**
 
-`google-forms-builder.gs` builds both Google Forms in one go, with every question, required flag, hint, description, privacy notice and thank-you message:
+```
+Create a form titled "Request a TA: Second Desk at U of T" with this description:
 
-1. Go to **script.google.com** and click **New project**. Delete the sample code and paste in the whole file.
-2. Optional: put a Drive folder ID in `FOLDER_ID` (the long code at the end of the folder's link) so both forms land in that folder.
-3. Pick `createBothForms` in the function menu and click **Run**. Approve the permissions (Forms and Drive, your own account).
-4. Open the **Execution log**: it prints each form's share link and edit link. Run it only once; running again makes new copies.
+"Thanks for welcoming a Second Desk TA into your classroom! Our TAs are U of T students who want to teach and mentor your students and work with you as part of your school's teaching community. You lead; they work alongside you. Every TA commits to a minimum of one fixed hour a week, and we encourage them to come in whenever they're free. Please send one response per class you'd like help in. Every TA completes a Level 3 Vulnerable Sector Check (required by the TDSB), orientation, and an intro session at the school before starting.
 
-How it differs from the Microsoft versions:
+Privacy: Second Desk at U of T collects this information to match TAs with teachers at our partner TDSB high school and to contact you about your placement. It is seen only by Second Desk's President and Placement Coordinator, and the relevant details (names and schedules) are shared with the matched teacher or TA and the school. We don't share it with anyone else or use it for anything else. We keep it while you're part of the program and delete it within one year after you leave. To see, correct or delete your information, email [PLACEMENTS EMAIL]."
 
-- **No sign-in check.** Instead, the TA form adds a required **U of T email** question that only accepts `@mail.utoronto.ca` or `@utoronto.ca`, and the teacher form only accepts `@tdsb.on.ca` addresses. Someone could still type a classmate's address, so confirm by replying to that email before placing anyone.
-- Responses can go straight into the Placement Tracker: in each form, **Responses → Link to Sheets → Select existing spreadsheet**.
+Add these questions in this exact order, with these exact choices. Use the question types and required settings shown.
 
-## 4. After both forms are live
+1. Your name (Text, required)
+2. Your TDSB email (Text, required)
+3. Course code and name (Text, required). Subtitle: "For example: MPM2D, Grade 10 Math"
+4. Which day(s) does this class run? (Choice, multiple answers allowed, required): Monday / Tuesday / Wednesday / Thursday / Friday
+5. Period (Choice, required): 1 / 2 / 3 / 4 / Other
+6. How many TAs would be helpful in this class? (Choice, required): 1 / 2 / 3 / 4 or more
+7. What would you most like help with? (Choice, multiple answers allowed, required): Work periods / Helping individual students who are stuck / Mentoring particular students / Small groups / Labs / Review sessions / Other
+8. Subject background you'd prefer your TA to have (Text, optional)
+9. Anything your TA should know about this class? (Long answer, optional)
+10. Beyond their weekly hour, would you welcome your TA coming in at other times? (Choice, required): Yes, whenever they're free / Yes, if they check with me first / Not for now
+11. Best way to reach you, for the introduction or if your TA is running late (Text, required)
+```
 
-- Put both links in `src/config.ts`, run `npm run check`, and push to `main`. The "link coming soon" buttons become real buttons.
-- Run `npm run qr` to make QR codes for the poster and flyer.
-- The tracker automation brief in Drive assumes Google Forms. Microsoft Forms saves to Excel instead, so for now copy new responses into the Placement Tracker by hand (or adapt that brief later).
-- Before naming the school in either form, wait for the principal's OK, same as the website. The privacy notice says "our partner TDSB high school" until then.
+**Check after Copilot drafts it:**
+- Q4 and Q7 allow **multiple answers**. Q9 has **Long answer** on.
+- **Required** is on for every question except 8 and 9.
+
+**Settings (⋯ → Settings):**
+- Who can fill out this form: **Anyone can respond**
+- One response per person: **off** (teachers send one per class)
+- Get email notification of each response: **on**
+- Customize thank you message:
+  > Thank you! We've received your request. Once we've matched a TA to your class, we'll introduce you by email before their first visit. Questions? Email [PLACEMENTS EMAIL].
+
+---
+
+## 3. After both forms are live
+
+1. Click **Collect responses** on each form and copy the link.
+2. Paste the links into `volunteerFormUrl` and `teacherFormUrl` in `src/config.ts`, then push to `main`. Vercel redeploys on its own.
+3. Open each link in a private window to make sure it opens without signing in.
+
+Microsoft Forms saves responses to an Excel file in OneDrive. Copy new responses into the Placement Tracker, or adjust the tracker automation brief in Drive before handing it to a coding agent.
