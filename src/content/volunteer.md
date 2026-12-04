@@ -28,8 +28,8 @@ faq:
     answer: A Level 3 Vulnerable Sector Check, required by the TDSB. We walk you through it.
   - question: Can I start mid-semester?
     answer: Yes. Applications are open year-round.
-  - question: Can I choose my subject?
-    answer: Tell us what you're comfortable with; we match on availability and fit.
+  - question: What subjects can I help with?
+    answer: "Tell us which subjects you're comfortable with when you apply. Teachers can request volunteers for any class, and we match you on availability and fit. You won't be teaching the lesson yourself: you help students who are stuck, while the teacher leads. Once you're placed, you can also arrange to help in other classes and subjects."
   - question: Does it count for anything?
     answer: You can get an hours letter.
 ---
