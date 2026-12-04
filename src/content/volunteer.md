@@ -22,8 +22,8 @@ groundRules:
 faq:
   - question: Do I need teaching experience?
     answer: No. Orientation and the intro session cover what you need. But if you do, please let us know!
-  - question: How much time is it?
-    answer: At least 1 hour a week, same time every week, plus travel. More if you and your teacher want.
+  - question: What's the time commitment?
+    answer: "The minimum is 1 hour a week, at the same time each week (a morning or afternoon block covering at least one class period), plus travel to the school. Before your first visit, you'll also do orientation and an intro session at the school. Beyond that, it's up to you: you can arrange extra visits with your teacher, or help in other classes, periods or subjects. The weekly hour is a starting point, not a limit."
   - question: What's the police check?
     answer: A Level 3 Vulnerable Sector Check, required by the TDSB. We walk you through it.
   - question: Can I start mid-semester?
