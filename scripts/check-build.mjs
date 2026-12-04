@@ -47,13 +47,13 @@ try {
   ok(!/<(link|img|iframe)[^>]+(src|href)="https?:\/\/(?!localhost)/i.test(a.all), 'no third-party assets (fonts are self-hosted)');
   ok(!/document\.cookie|google-analytics|gtag|googletagmanager|plausible|fbq\(/i.test(a.all), 'no cookies, analytics or trackers');
   ok(!new RegExp(SCHOOL).test(a.all), 'school name hidden while showSchoolName is false');
-  ok(/a TDSB high school in Toronto/.test(a.html.volunteer), 'volunteer page says "a TDSB high school in Toronto"');
+  ok(/a TDSB high school in Toronto/.test(a.html.volunteer) && /a TDSB high school in Toronto/.test(a.html['how-it-works']), 'volunteer and how-it-works pages say "a TDSB high school in Toronto"');
   ok(!/Co-Curricular Record/.test(a.all), 'recognition line hidden while showRecognition is false');
   ok(!/class="stats"/.test(a.html.home), 'stats strip hidden while all stats are 0');
   ok(/<ol class="steps steps-nine"/.test(a.html['how-it-works']), 'volunteer steps are a real ordered list');
   ok((a.html['how-it-works'].match(/<li class="step"/g) || []).length === 13, 'how it works shows 9 + 4 steps');
   ok(!/class="step-arrow"(?![^>]*aria-hidden="true")/.test(a.all), 'every step arrow is aria-hidden');
-  ok((a.html.volunteer.match(/<details>/g) || []).length === 6, 'FAQ uses <details> (6 questions)');
+  ok((a.html.volunteer.match(/<details>/g) || []).length === (fs.readFileSync('src/content/volunteer.md', 'utf8').match(/- question:/g) || []).length, 'FAQ uses <details> (one per question)');
   const formLabel = /on (Microsoft|Google) Forms( \(link coming soon\))?<\/(a|span)>/;
   ok(formLabel.test(a.html.volunteer) && formLabel.test(a.html.teachers), 'form links say where they go');
   ok(!/href="\[|href="mailto:\[/.test(a.all), 'no broken links to [PLACEHOLDERS]');
@@ -79,7 +79,7 @@ try {
   const c = build((s) =>
     set('showSchoolName', 'true')(set('showRecognition', 'true')(set('volunteersPlaced', '12')(set('vscCost', "'Free <b>& quick'")(s)))),
   );
-  ok(c.html.volunteer.includes(`${SCHOOL}, a TDSB high school in Toronto`), 'school name shown when showSchoolName is true');
+  ok(c.html.volunteer.includes(`${SCHOOL}, a TDSB high school in Toronto`) && c.html['how-it-works'].includes(SCHOOL), 'school name shown when showSchoolName is true');
   ok(/Co-Curricular Record/.test(c.html.about), 'recognition line shown when showRecognition is true');
   ok(/class="stats"/.test(c.html.home), 'stats strip shown when a stat is above 0');
   ok(c.html.volunteer.includes('Free &lt;b&gt;&amp; quick'), 'config text is escaped safely in Markdown pages');

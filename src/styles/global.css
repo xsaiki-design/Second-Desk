@@ -624,27 +624,6 @@ main:focus {
   .steps-nine .step:nth-child(3n) .step-arrow {
     display: none;
   }
-
-  .steps-four {
-    grid-template-columns: repeat(4, 1fr);
-    column-gap: 2.5rem;
-  }
-
-  .steps-four .step:nth-child(2n) .step-arrow {
-    display: block;
-  }
-
-  .steps-four .step:last-child .step-arrow {
-    display: none;
-  }
-
-  .steps-four .step-card {
-    padding: 4rem 1.25rem 1.1rem;
-  }
-
-  .steps-four .step-num {
-    left: 1.25rem;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {

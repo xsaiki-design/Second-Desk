@@ -2,7 +2,7 @@
 title: Contact
 description: How to reach Second Desk at U of T.
 heading: Contact
-intro: Questions about becoming a TA or requesting one? Get in touch.
+intro: Questions about becoming a TA, or bringing one into your classroom? We'd love to hear from you.
 sections:
   emailLabel: Email
   instagramLabel: Instagram

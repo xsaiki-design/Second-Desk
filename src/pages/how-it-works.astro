@@ -19,20 +19,21 @@ const s = data.sections ?? {};
   <section class="section" aria-labelledby="volunteer-steps">
     <div class="wrap">
       <h2 id="volunteer-steps">{s.volunteerHeading ?? 'For TAs'}</h2>
-      <StepFlow steps={data.volunteerSteps ?? []} labelledby="volunteer-steps" />
+      <StepFlow steps={(data.volunteerSteps ?? []).map((st) => ({ ...st, text: fill(st.text) }))} labelledby="volunteer-steps" />
     </div>
   </section>
 
   <section class="section section-sand" aria-labelledby="teacher-steps">
     <div class="wrap">
       <h2 id="teacher-steps">{s.teacherHeading ?? 'For teachers'}</h2>
-      <StepFlow steps={data.teacherSteps ?? []} labelledby="teacher-steps" variant="four" />
+      <StepFlow steps={(data.teacherSteps ?? []).map((st) => ({ ...st, text: fill(st.text) }))} labelledby="teacher-steps" variant="four" />
     </div>
   </section>
 
   <section class="section" aria-labelledby="cta-heading">
     <div class="wrap">
       <h2 id="cta-heading">{s.ctaHeading ?? 'Ready to start?'}</h2>
+      {s.ctaText && <p class="lede">{fill(s.ctaText)}</p>}
       <div class="button-row">
         <a class="button" href={url('volunteer')}>Volunteer with us</a>
         <a class="button button-secondary" href={url('teachers')}>Request a TA</a>

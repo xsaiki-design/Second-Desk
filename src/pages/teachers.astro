@@ -6,7 +6,7 @@ import FormButton from '../components/FormButton.astro';
 import { page } from '../lib/content';
 import { fill } from '../lib/site';
 
-const { data } = await page('teachers');
+const { data, html } = await page('teachers');
 const steps = (await page('how-it-works')).data.teacherSteps ?? [];
 const s = data.sections ?? {};
 ---
@@ -30,20 +30,29 @@ const s = data.sections ?? {};
     </div>
   </section>
 
-  <section class="section section-sand" aria-labelledby="role-heading">
+  {html && (
+    <section class="section section-sand" aria-labelledby="working-heading">
+      <div class="wrap narrow prose">
+        <h2 id="working-heading">{s.workingHeading ?? 'Working together'}</h2>
+        <Fragment set:html={html} />
+      </div>
+    </section>
+  )}
+
+  <section class="section" aria-labelledby="role-heading">
     <div class="wrap narrow">
       <RoleTable heading={s.roleHeading ?? "What TAs do and don't do"} />
     </div>
   </section>
 
-  <section class="section" aria-labelledby="clearance-heading">
+  <section class="section section-sand" aria-labelledby="clearance-heading">
     <div class="wrap narrow">
       <h2 id="clearance-heading">{s.clearanceHeading ?? 'Before a TA starts'}</h2>
       {data.clearance && <p>{fill(data.clearance)}</p>}
     </div>
   </section>
 
-  <section class="section section-sand" aria-labelledby="request-heading">
+  <section class="section" aria-labelledby="request-heading">
     <div class="wrap narrow">
       <h2 id="request-heading">{s.requestHeading ?? 'Request a TA'}</h2>
       <div class="button-row">
