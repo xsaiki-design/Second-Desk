@@ -21,7 +21,7 @@ groundRules:
   - Tell the teacher right away if a student says something worrying.
 faq:
   - question: Do I need teaching experience?
-    answer: No. Orientation and the intro session cover what you need.
+    answer: No. Orientation and the intro session cover what you need. But if you do, please let us know!
   - question: How much time is it?
     answer: At least 1 hour a week, same time every week, plus travel. More if you and your teacher want.
   - question: What's the police check?
