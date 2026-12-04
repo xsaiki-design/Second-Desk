@@ -27,7 +27,7 @@ faq:
   - question: What's the police check?
     answer: "Every TA needs a Level 3 Vulnerable Sector Check, which the TDSB requires before working in a school. We'll walk you through the application step by step, so there's no guesswork."
   - question: Can I start mid-semester?
-    answer: "Yes! Unlike programs that only recruit once a year, Second Desk is open to all U of T students at any point in the semester. Whenever you're ready to get involved, we'll get you onboarded and matched with a host teacher."
+    answer: "Yes! Second Desk is open to all U of T students at any point in the semester. Whenever you're ready to get involved, we'll get you onboarded and matched with a host teacher, and the club and your fellow TAs will be there to support you."
   - question: What subjects can I help with?
     answer: "When you apply, you'll let us know which subjects you feel comfortable supporting. Teachers across the school can request TAs for any class, and we'll match you based on your weekly availability and subject fit. Your role is to help and teach students: circulate, encourage them, and explain concepts when they get stuck. Once you're part of the school community, you're welcome to teach across different subjects and classrooms, and to take the initiative to get involved in the areas you care about most."
   - question: Does it count for anything?
