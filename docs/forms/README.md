@@ -9,10 +9,14 @@ Two forms, each made **inside the organization it checks for**, so only the righ
 
 Each takes about 15 minutes. Do the TA form first.
 
+There's also a **Google Forms version** of both (section 3), built automatically by a script. Google Forms can't require a UTORid or TDSB sign-in, so use it only as a backup or for testing; the Microsoft versions are the ones to link from the website.
+
+Sources: the questions start from "Second Desk — Intake Forms (Draft)" in Drive, updated to the website (1 hour a week, the TA wording), with the chat, code of conduct and intro-call details from the Volunteer Operations Pack and Training Guide. Every question maps to a column in the Placement Tracker.
+
 ## 1. Build the TA application form (UofT account)
 
 1. Go to **forms.office.com** and sign in with your UTORid.
-2. Choose **Quick import** and upload `volunteer-application-form.docx`. Forms turns it into a draft: the title, 15 questions and their choices. (No Quick import button? Choose **New Form** and add the questions by hand from the table below.)
+2. Choose **Quick import** and upload `volunteer-application-form.docx`. Forms turns it into a draft: the title, 15 questions and their choices. Quick import is a best guess, so compare it against the table below. (No Quick import button? Choose **New Form** and add the questions by hand from the table below.)
 3. Click **Review questions**, then go down the table below and for each question:
    - check the type (turn on **Multiple answers** and **Long answer** where it says so),
    - switch on **Required** where it says Yes,
@@ -55,7 +59,7 @@ Each takes about 15 minutes. Do the TA form first.
 
 **Thank-you message** (Settings → Customize thank you message):
 
-> Thanks for applying to Second Desk! We review every application and will be in touch by email with next steps, including your Vulnerable Sector Check and orientation. Questions? Email [PLACEMENTS EMAIL].
+> Thanks for applying to Second Desk! We review every application and will be in touch by email to set up a short, friendly chat, then walk you through your Vulnerable Sector Check and orientation. Questions? Email [PLACEMENTS EMAIL].
 
 ## 2. Build the teacher request form (TDSB account)
 
@@ -86,13 +90,27 @@ Same steps, signed in with a TDSB account, uploading `teacher-request-form.docx`
 | 8 | Subject background you'd prefer your TA to have (optional) | Text |  |  |
 | 9 | Anything your TA should know about this class? | Text (Long answer on) |  | For example: what you're working on this term, classroom routines, or how you like TAs to circulate. |
 | 10 | Beyond their weekly hour, would you welcome your TA dropping in at other times? | Choice | Yes | TAs arrange any extra visits with you directly. |
-| 11 | Best way to reach you for the introduction | Text |  | We'll introduce you to your TA by email, with an optional short call. |
+| 11 | Best way to reach you, for the introduction or if your TA is running late | Text |  | We'll introduce you to your TA by email, with an optional short call. |
 
 **Thank-you message** (Settings → Customize thank you message):
 
 > Thank you! We've received your request. Once we've matched a TA to your class, we'll introduce you by email before their first visit. Questions? Email [PLACEMENTS EMAIL].
 
-## 3. After both forms are live
+## 3. Google Forms version (backup)
+
+`google-forms-builder.gs` builds both Google Forms in one go, with every question, required flag, hint, description, privacy notice and thank-you message:
+
+1. Go to **script.google.com** and click **New project**. Delete the sample code and paste in the whole file.
+2. Optional: put a Drive folder ID in `FOLDER_ID` (the long code at the end of the folder's link) so both forms land in that folder.
+3. Pick `createBothForms` in the function menu and click **Run**. Approve the permissions (Forms and Drive, your own account).
+4. Open the **Execution log**: it prints each form's share link and edit link. Run it only once; running again makes new copies.
+
+How it differs from the Microsoft versions:
+
+- **No sign-in check.** Instead, the TA form adds a required **U of T email** question that only accepts `@mail.utoronto.ca` or `@utoronto.ca`, and the teacher form only accepts `@tdsb.on.ca` addresses. Someone could still type a classmate's address, so confirm by replying to that email before placing anyone.
+- Responses can go straight into the Placement Tracker: in each form, **Responses → Link to Sheets → Select existing spreadsheet**.
+
+## 4. After both forms are live
 
 - Put both links in `src/config.ts`, run `npm run check`, and push to `main`. The "link coming soon" buttons become real buttons.
 - Run `npm run qr` to make QR codes for the poster and flyer.
