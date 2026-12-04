@@ -38,7 +38,7 @@ faq:
 
 You'll be matched with a teacher, and we'll introduce you by email (with an optional short call) before your first day. Use that time to get to know each other: what the class is working on, when you'll come in, and where you can be most useful.
 
-From then on, it's a working relationship. Keep talking with your teacher about what's going well, which students could use more help, and when an extra hand would make a difference. The teacher leads; you're the extra helper who knows the class.
+From then on, it's a working relationship. Keep talking with your teacher about what's going well, which students could use more help, and when an extra hand would make a difference.
 
 ## The commitment
 
