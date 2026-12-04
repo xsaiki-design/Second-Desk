@@ -5,13 +5,16 @@ import '@fontsource/nunito-sans/latin-700.css';
 import '../styles/global.css';
 import fs from 'node:fs';
 import { config } from '../config';
-import { url, mailto } from '../lib/site';
+import { url } from '../lib/site';
+import ContactLink from '../components/ContactLink.astro';
 
 interface Props {
   title: string;
   description: string;
+  /** Keep this page out of search results (used by the 404 page). */
+  noindex?: boolean;
 }
-const { title, description } = Astro.props;
+const { title, description, noindex = false } = Astro.props;
 const pageTitle = title === config.clubName ? title : `${title} · ${config.clubName}`;
 const hasLogo = fs.existsSync(new URL('../../public/logo.svg', import.meta.url));
 
@@ -24,6 +27,8 @@ const nav = [
 ];
 const here = Astro.url.pathname.replace(/\/?$/, '/');
 const canonical = new URL(Astro.url.pathname, Astro.site);
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const ogImage = new URL(`${base}/og-image.png`, Astro.site);
 ---
 
 <!doctype html>
@@ -33,12 +38,20 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
-    <link rel="canonical" href={canonical} />
-    <link rel="icon" href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/favicon.svg`} type="image/svg+xml" />
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
+    <link rel="icon" href={`${base}/favicon.svg`} type="image/svg+xml" />
+    <link rel="apple-touch-icon" href={`${base}/apple-touch-icon.png`} />
     <meta name="theme-color" content="#1F3A5F" />
     <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={config.clubName} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Second Desk: An extra helper in every classroom." />
+    <meta name="twitter:card" content="summary_large_image" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to main content</a>
@@ -46,7 +59,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
       <div class="wrap header-inner">
         <a class="wordmark" href={url()} aria-current={here === url() ? 'page' : undefined}>
           {hasLogo ? (
-            <img src={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/logo.svg`} alt="Second Desk" height="40" />
+            <img src={`${base}/logo.svg`} alt="Second Desk" height="40" />
           ) : (
             <span>Second Desk</span>
           )}
@@ -71,8 +84,8 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
       <div class="wrap footer-inner">
         <p class="footer-name">{config.clubName}</p>
         <ul class="footer-links">
-          <li><a href={mailto()}>Email: {config.email}</a></li>
-          <li><a href={config.instagramUrl}>Instagram</a></li>
+          <li><ContactLink kind="email" /></li>
+          <li><ContactLink kind="instagram" /></li>
         </ul>
       </div>
     </footer>

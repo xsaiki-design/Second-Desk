@@ -1,0 +1,18 @@
+---
+// The club email or Instagram link. While the value in config.ts is still a
+// [PLACEHOLDER], it shows as plain text instead of a broken link.
+import { config } from '../config';
+import { isPlaceholder, mailto } from '../lib/site';
+
+interface Props {
+  kind: 'email' | 'instagram';
+  text?: string;
+  class?: string;
+}
+const { kind, text, class: className } = Astro.props;
+const value = kind === 'email' ? config.email : config.instagramUrl;
+const href = kind === 'email' ? mailto() : config.instagramUrl;
+const label = text ?? (kind === 'email' ? config.email : 'Instagram');
+---
+
+{isPlaceholder(value) ? <span class:list={[className, 'pending']}>{label}</span> : <a class={className} href={href}>{label}</a>}

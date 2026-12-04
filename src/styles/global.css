@@ -35,6 +35,13 @@ body {
   font-family: var(--font-body);
   font-size: 1.0625rem;
   line-height: 1.65;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
 }
 
 h1,
@@ -643,5 +650,119 @@ main:focus {
 @media (prefers-reduced-motion: reduce) {
   * {
     transition: none !important;
+  }
+}
+
+/* A form or contact link the club hasn't filled in yet (see README) */
+.button-pending {
+  background: var(--white);
+  border: 2px dashed var(--navy-soft);
+  color: var(--navy);
+  font-weight: 700;
+  cursor: default;
+}
+
+.button-pending:hover {
+  background: var(--white);
+}
+
+.pending {
+  font-style: italic;
+}
+
+.link-list {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 0;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.link-list a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+/* Printing: a clean black-on-white handout, with link addresses written out */
+@media print {
+  body {
+    background: #fff;
+    font-size: 11pt;
+  }
+
+  .skip-link,
+  .site-header nav,
+  .step-arrow {
+    display: none !important;
+  }
+
+  .site-header,
+  .site-footer,
+  .section-sand,
+  .role-table thead th {
+    background: none !important;
+    color: var(--navy) !important;
+  }
+
+  .site-header .wordmark,
+  .site-footer a,
+  .footer-links a {
+    color: var(--navy) !important;
+  }
+
+  .section,
+  .hero,
+  .page-head {
+    padding: 0.75rem 0;
+  }
+
+  .button {
+    border: 2px solid var(--navy);
+    background: none;
+  }
+
+  a.button[href^='http']::after,
+  .site-footer a[href^='http']::after,
+  .site-footer a[href^='mailto']::after {
+    content: ' (' attr(href) ')';
+    font-weight: 400;
+  }
+
+  .site-footer a[href^='mailto']::after {
+    content: '';
+  }
+
+  .card,
+  .step-card,
+  .faq details,
+  .role-table {
+    box-shadow: none;
+    border: 1px solid #ccc;
+    break-inside: avoid;
+  }
+
+  .steps {
+    display: block;
+  }
+
+  .step {
+    break-inside: avoid;
+    margin-bottom: 0.5rem;
+  }
+
+  /* Print every FAQ answer, even if it's closed on screen */
+  .faq details::details-content {
+    content-visibility: visible;
+    display: block;
+  }
+
+  .faq summary {
+    list-style: none;
+  }
+
+  h2,
+  h3 {
+    break-after: avoid;
   }
 }

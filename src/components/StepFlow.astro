@@ -3,13 +3,14 @@
 // the order comes from the <ol> itself.
 interface Props {
   steps: { title: string; text: string }[];
-  label: string;
+  /** id of the heading that names this list */
+  labelledby: string;
   variant?: 'nine' | 'four';
 }
-const { steps, label, variant = 'nine' } = Astro.props;
+const { steps, labelledby, variant = 'nine' } = Astro.props;
 ---
 
-<ol class:list={['steps', `steps-${variant}`]} aria-label={label}>
+<ol class:list={['steps', `steps-${variant}`]} aria-labelledby={labelledby}>
   {steps.map((step, i) => (
     <li class="step">
       <div class="step-card">

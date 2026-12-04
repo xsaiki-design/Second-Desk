@@ -25,4 +25,7 @@ export function fill(text: string): string {
 
 export const mailto = () => `mailto:${config.email}`;
 
+/** True while a config value is still a [BRACKETED PLACEHOLDER]. */
+export const isPlaceholder = (value: string) => /^\[.*\]$/.test(value.trim());
+
 export const hasStats = () => Object.values(config.stats).some((n) => n > 0);

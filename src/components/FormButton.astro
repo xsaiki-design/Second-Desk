@@ -1,7 +1,10 @@
 ---
 // A button that links out to one of the club's forms. The label always says
-// where it goes, e.g. "Apply now on Google Forms".
+// where it goes, e.g. "Apply now on Google Forms". While the link in
+// config.ts is still a [PLACEHOLDER], it shows as a greyed-out label instead
+// of a broken link.
 import { config } from '../config';
+import { isPlaceholder } from '../lib/site';
 
 interface Props {
   form: 'volunteer' | 'teacher';
@@ -9,6 +12,11 @@ interface Props {
 }
 const { form, label } = Astro.props;
 const href = form === 'volunteer' ? config.volunteerFormUrl : config.teacherFormUrl;
+const text = `${label} on ${config.formProvider}`;
 ---
 
-<a class="button" href={href}>{label} on {config.formProvider}</a>
+{isPlaceholder(href) ? (
+  <span class="button button-pending">{text} (link coming soon)</span>
+) : (
+  <a class="button" href={href}>{text}</a>
+)}

@@ -19,14 +19,14 @@ const s = data.sections ?? {};
   <section class="section" aria-labelledby="volunteer-steps">
     <div class="wrap">
       <h2 id="volunteer-steps">{s.volunteerHeading ?? 'For volunteers'}</h2>
-      <StepFlow steps={data.volunteerSteps ?? []} label={s.volunteerHeading ?? 'For volunteers'} />
+      <StepFlow steps={data.volunteerSteps ?? []} labelledby="volunteer-steps" />
     </div>
   </section>
 
   <section class="section section-sand" aria-labelledby="teacher-steps">
     <div class="wrap">
       <h2 id="teacher-steps">{s.teacherHeading ?? 'For teachers'}</h2>
-      <StepFlow steps={data.teacherSteps ?? []} label={s.teacherHeading ?? 'For teachers'} variant="four" />
+      <StepFlow steps={data.teacherSteps ?? []} labelledby="teacher-steps" variant="four" />
     </div>
   </section>
 

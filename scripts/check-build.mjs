@@ -52,7 +52,12 @@ try {
   ok((a.html['how-it-works'].match(/<li class="step"/g) || []).length === 13, 'how it works shows 9 + 4 steps');
   ok(!/class="step-arrow"(?![^>]*aria-hidden="true")/.test(a.all), 'every step arrow is aria-hidden');
   ok((a.html.volunteer.match(/<details>/g) || []).length === 6, 'FAQ uses <details> (6 questions)');
-  ok(/on Google Forms<\/a>/.test(a.html.volunteer) && /on Google Forms<\/a>/.test(a.html.teachers), 'form links say where they go');
+  const formLabel = /on Google Forms( \(link coming soon\))?<\/(a|span)>/;
+  ok(formLabel.test(a.html.volunteer) && formLabel.test(a.html.teachers), 'form links say where they go');
+  ok(!/href="\[|href="mailto:\[/.test(a.all), 'no broken links to [PLACEHOLDERS]');
+  ok(fs.existsSync('dist/404.html') && /Page not found/.test(fs.readFileSync('dist/404.html', 'utf8')), '404 page built');
+  ok((fs.readFileSync('dist/sitemap.xml', 'utf8').match(/<loc>/g) || []).length === 6, 'sitemap lists the six pages');
+  ok(Object.values(a.html).every((h) => /property="og:image"/.test(h)), 'every page has a share preview image');
   ok(/For anything about a student(&#39;|')s safety, contact the school directly\./.test(a.html.contact), 'contact page has the safety line');
 
   // 2. Changing one link in config.ts updates every page that uses it
@@ -60,6 +65,7 @@ try {
   ok((b.html.volunteer.match(/href="https:\/\/example\.org\/test-volunteer-form"/g) || []).length === 2, 'new volunteer form URL on the volunteer page (both buttons)');
   ok(/href="https:\/\/example\.org\/test-volunteer-form"/.test(b.html.contact), 'new volunteer form URL on the contact page');
   ok(Object.values(b.html).every((h) => h.includes('mailto:test@example.org')), 'new email in every page footer');
+  ok(/<a class="button" href="https:\/\/example\.org\/test-volunteer-form">Apply now on Google Forms<\/a>/.test(b.html.volunteer), 'filled-in form link becomes a real button');
   ok(!b.all.includes('[VOLUNTEER FORM URL]'), 'old volunteer form placeholder gone everywhere');
 
   // 3. Flags and stats on
@@ -73,6 +79,11 @@ try {
   fs.writeFileSync(CONFIG, original);
   execSync('npx astro build', { stdio: 'ignore' });
 }
+
+// Remaining placeholders, so the club knows what's left before launch
+const left = [...new Set([...original.matchAll(/'(\[[^\]]+\])'/g)].map((m) => m[1]))];
+const flags = ['showSchoolName', 'showRecognition'].filter((f) => new RegExp(`${f}: false`).test(original));
+console.log(`\nStill to fill in (src/config.ts): ${[...left, ...flags.map((f) => `${f} is off`)].join(' · ') || 'nothing'}`);
 
 console.log(failures ? `\n${failures} check(s) failed` : '\nAll checks passed');
 process.exit(failures ? 1 : 0);
