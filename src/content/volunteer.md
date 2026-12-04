@@ -38,8 +38,8 @@ faq:
 
 - **Where:** {school}.
 - **Minimum:** 1 hour a week, at the same time each week (morning or afternoon), covering at least one class period.
-- **Beyond the minimum:** you can arrange extra visits directly with teachers: other classes, periods, teachers or subjects.
+- **Beyond the minimum:** totally up to you. Once you know your teacher and the school, you can set up extra visits with teachers directly: another class, another period, a different teacher or subject. Come in more when you have the time, and keep it to your hour when you don't.
 - **Before you start:** a Level 3 Vulnerable Sector Check (required by the TDSB), orientation, and an intro session at the school.
 - **Cost:** {vscCost}
 
-The weekly hour is a starting point, not a limit.
+Think of the weekly hour as your way in the door, not a cap. The bigger goal is for you to become part of the school's teaching community, and to get involved and contribute in whatever way works for you.
