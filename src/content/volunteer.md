@@ -9,6 +9,7 @@ sections:
   faqHeading: Questions
   applyHeading: Apply now
   applyText: Applications are open year-round.
+  signInNote: Only UofT students can apply. The form asks you to sign in with your UTORid before it opens.
   stepsLink: See every step, from applying to your first day
 groundRules:
   - Never be alone with a student.

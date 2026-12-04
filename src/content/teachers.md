@@ -8,6 +8,7 @@ sections:
   roleHeading: What volunteers do and don't do
   clearanceHeading: Before a volunteer starts
   requestHeading: Request a volunteer
+  signInNote: The request form is for TDSB staff. It asks you to sign in with your TDSB account before it opens.
 clearance: Every volunteer gets a Level 3 Vulnerable Sector Check (required by the TDSB), completes orientation, and attends an intro session at the school before starting.
 # The four teacher steps are edited in how-it-works.md (shared by both pages).
 ---

@@ -54,9 +54,11 @@ try {
   ok((a.html['how-it-works'].match(/<li class="step"/g) || []).length === 13, 'how it works shows 9 + 4 steps');
   ok(!/class="step-arrow"(?![^>]*aria-hidden="true")/.test(a.all), 'every step arrow is aria-hidden');
   ok((a.html.volunteer.match(/<details>/g) || []).length === 6, 'FAQ uses <details> (6 questions)');
-  const formLabel = /on Google Forms( \(link coming soon\))?<\/(a|span)>/;
+  const formLabel = /on (Microsoft|Google) Forms( \(link coming soon\))?<\/(a|span)>/;
   ok(formLabel.test(a.html.volunteer) && formLabel.test(a.html.teachers), 'form links say where they go');
   ok(!/href="\[|href="mailto:\[/.test(a.all), 'no broken links to [PLACEHOLDERS]');
+  ok(/sign in with your UTORid/.test(a.html.volunteer), 'volunteer page says the form needs a UTORid sign-in');
+  ok(/sign in with your TDSB account/.test(a.html.teachers), 'teachers page says the form needs a TDSB sign-in');
   ok(fs.existsSync('dist/404.html') && /Page not found/.test(fs.readFileSync('dist/404.html', 'utf8')), '404 page built');
   ok((fs.readFileSync('dist/sitemap.xml', 'utf8').match(/<loc>/g) || []).length === 6, 'sitemap lists the six pages');
   ok(Object.values(a.html).every((h) => /property="og:image"/.test(h)), 'every page has a share preview image');
@@ -67,7 +69,7 @@ try {
   ok((b.html.volunteer.match(/href="https:\/\/example\.org\/test-volunteer-form"/g) || []).length === 2, 'new volunteer form URL on the volunteer page (both buttons)');
   ok(/href="https:\/\/example\.org\/test-volunteer-form"/.test(b.html.contact), 'new volunteer form URL on the contact page');
   ok(Object.values(b.html).every((h) => h.includes('mailto:test@example.org')), 'new email in every page footer');
-  ok(/<a class="button" href="https:\/\/example\.org\/test-volunteer-form">Apply now on Google Forms<\/a>/.test(b.html.volunteer), 'filled-in form link becomes a real button');
+  ok(/<a class="button" href="https:\/\/example\.org\/test-volunteer-form">Apply now on Microsoft Forms<\/a>/.test(b.html.volunteer), 'filled-in form link becomes a real button');
   ok(!b.all.includes('[VOLUNTEER FORM URL]'), 'old volunteer form placeholder gone everywhere');
 
   ok(!/<img[^>]+logo\.svg/.test(a.html.home), 'text wordmark while there is no logo.svg');

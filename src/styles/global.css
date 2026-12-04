@@ -766,3 +766,10 @@ main:focus {
     break-after: avoid;
   }
 }
+
+/* Small line under a form button, e.g. "sign in with your UTORid" */
+.form-note {
+  margin-top: 0.75rem;
+  font-size: 0.95rem;
+  max-width: 40em;
+}

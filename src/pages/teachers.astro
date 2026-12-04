@@ -19,6 +19,7 @@ const s = data.sections ?? {};
       <div class="button-row">
         <FormButton form="teacher" label="Request a volunteer" />
       </div>
+      {s.signInNote && <p class="form-note">{fill(s.signInNote)}</p>}
     </div>
   </section>
 
@@ -48,6 +49,7 @@ const s = data.sections ?? {};
       <div class="button-row">
         <FormButton form="teacher" label="Request a volunteer" />
       </div>
+      {s.signInNote && <p class="form-note">{fill(s.signInNote)}</p>}
     </div>
   </section>
 </Base>

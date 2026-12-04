@@ -40,6 +40,7 @@ const s = data.sections ?? {};
         <FormButton form="volunteer" label="Apply" />
         <FormButton form="teacher" label="Request a volunteer" />
       </div>
+      {s.formsNote && <p class="form-note">{fill(s.formsNote)}</p>}
     </div>
   </section>
 </Base>

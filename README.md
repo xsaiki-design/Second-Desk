@@ -1,6 +1,6 @@
 # Second Desk at U of T — website
 
-A small static website that gets UofT students to apply as volunteers and teachers to request one. Both actions link out to the club's Google Forms. The site collects no personal data and uses no cookies, analytics or third-party scripts.
+A small static website that gets UofT students to apply as volunteers and teachers to request one. Both actions link out to forms that require a sign-in: UTORid for volunteers, a TDSB account for teachers. The site collects no personal data and uses no cookies, analytics or third-party scripts.
 
 **Public URL:** [NOT DEPLOYED YET] (it will be https://xsaiki-design.github.io/Second-Desk/ once GitHub Pages is switched on, see "Deploying" below)
 
@@ -65,9 +65,10 @@ Everything else is in **`src/config.ts`**. Change a value there and every page t
 
 | Setting | What it does |
 | --- | --- |
-| `volunteerFormUrl` | Every "Apply now on Google Forms" button |
-| `teacherFormUrl` | Every "Request a volunteer on Google Forms" button |
-| `formProvider` | The words after "on" in those buttons |
+| `volunteerFormUrl` | Every "Apply now on Microsoft Forms" button |
+| `volunteerFormProvider` | The words after "on" in those buttons |
+| `teacherFormUrl` | Every "Request a volunteer on Microsoft Forms" button |
+| `teacherFormProvider` | The words after "on" in those buttons (`'Google Forms'` if the TDSB form is a Google Form) |
 | `email` | The footer on every page and the Contact page |
 | `instagramUrl` | The footer on every page and the Contact page |
 | `exec` | The exec team on About: one `{ name: '…', role: '…' }` per person |
@@ -79,6 +80,29 @@ Everything else is in **`src/config.ts`**. Change a value there and every page t
 **Links not filled in yet:** while a form link, the email or the Instagram link is still a `[PLACEHOLDER]`, the site shows it as greyed-out "coming soon" text instead of a broken link. As soon as you put in the real value, it becomes a normal button or link.
 
 **Logo:** the header shows the text "Second Desk" until a file called `public/logo.svg` exists. Drop the logo in there and it is used automatically.
+
+## Setting up the two forms (sign-in required)
+
+A public website can't hide a link: anyone can see it. So the sign-in check is a setting on each form, and the site only links to it. Each form must be made **inside the organization it checks for**.
+
+**Volunteer application: UTORid sign-in**
+
+1. Sign in at office.com with a UofT account (UTORid) and open **Forms**. Create the form with the questions from "Second Desk — Intake Forms (Draft)" and the privacy notice.
+2. Open **⋯ → Settings → Who can fill out this form** and choose **Only people in my organization can respond**. Anyone opening the link now has to sign in with a UTORid first.
+3. Click **Collect responses**, copy the link, and paste it into `volunteerFormUrl` in `src/config.ts`.
+4. Test it: open the link in a private window. It should ask for a UofT sign-in, and a personal account should be refused.
+
+**Teacher request: TDSB sign-in**
+
+1. Someone with a TDSB account creates the form in that account: Microsoft Forms (office.com) or, if the board uses it, Google Forms.
+2. Restrict it to the TDSB: in Microsoft Forms, **Only people in my organization can respond**; in Google Forms, **Settings → Responses → Restrict to users in TDSB**. If that option is missing, the account can't restrict the form, so ask a staff contact to make it.
+3. Paste the link into `teacherFormUrl`, and set `teacherFormProvider` to `'Microsoft Forms'` or `'Google Forms'` to match.
+4. Test it in a private window with a non-TDSB account: it should be refused.
+5. "People in my organization" may include TDSB students as well as staff, depending on the board's setup. Keep the school and role questions on the form, and review every request before matching.
+
+**Heads-up for the tracker:** the forms and tracker automation brief (in Drive) assumes Google Forms feeding the Google Sheet tracker. Microsoft Forms saves responses to an Excel file in OneDrive instead, so either copy new responses into the tracker by hand or adjust that brief before handing it to a coding agent.
+
+The wording under each button ("sign in with your UTORid / TDSB account") is in `volunteer.md`, `teachers.md` and `contact.md` as `signInNote` / `formsNote`.
 
 ## Extras
 
@@ -110,8 +134,8 @@ These still need real values before launch. Everything in `[SQUARE BRACKETS]` sh
 
 | Placeholder | Where to change it | What's needed |
 | --- | --- | --- |
-| `[VOLUNTEER FORM URL]` | `src/config.ts` → `volunteerFormUrl` | Link to the volunteer application Google Form |
-| `[TEACHER FORM URL]` | `src/config.ts` → `teacherFormUrl` | Link to the teacher request Google Form |
+| `[VOLUNTEER FORM URL]` | `src/config.ts` → `volunteerFormUrl` | Link to the volunteer Microsoft Form, restricted to UofT (see "Setting up the two forms") |
+| `[TEACHER FORM URL]` | `src/config.ts` → `teacherFormUrl` | Link to the teacher request form, made in a TDSB account and restricted to the TDSB |
 | `[PLACEMENTS EMAIL]` | `src/config.ts` → `email` | The club's placements email address |
 | `[INSTAGRAM URL]` | `src/config.ts` → `instagramUrl` | Full link to the club's Instagram profile |
 | `[NAMES AND ROLES]` | `src/config.ts` → `exec` | Exec names and roles (no photos) |
