@@ -14,13 +14,15 @@ export function school(): string {
 
 /**
  * Words in content files that are filled in from config.ts:
- *   {school}   the partner school (follows showSchoolName)
+ *   {school}     the partner school (follows showSchoolName)
+ *   {theSchool}  "John Polanyi Collegiate Institute", or "the school" while it can't be named
  *   {vscCost}  what the Vulnerable Sector Check costs volunteers
  */
 export function fill(text: string, { html = false } = {}): string {
   const safe = (v: string) => (html ? escapeHtml(v) : v);
   return text
     .replaceAll('{school}', safe(school()))
+    .replaceAll('{theSchool}', safe(config.showSchoolName ? schoolName : 'the school'))
     .replaceAll('{vscCost}', safe(config.vscCost));
 }
 

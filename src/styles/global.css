@@ -752,3 +752,19 @@ main:focus {
   font-size: 0.95rem;
   max-width: 40em;
 }
+
+.form-list {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 0;
+  display: grid;
+  gap: 1.5rem;
+}
+
+.form-list .form-note {
+  margin-bottom: 0;
+}
+
+.contact-list .form-note {
+  margin: 0.25rem 0 0;
+}

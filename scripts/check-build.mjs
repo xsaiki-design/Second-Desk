@@ -62,7 +62,7 @@ try {
   ok(fs.existsSync('dist/404.html') && /Page not found/.test(fs.readFileSync('dist/404.html', 'utf8')), '404 page built');
   ok((fs.readFileSync('dist/sitemap.xml', 'utf8').match(/<loc>/g) || []).length === 6, 'sitemap lists the six pages');
   ok(Object.values(a.html).every((h) => /property="og:image"/.test(h)), 'every page has a share preview image');
-  ok(/For anything about a student(&#39;|')s safety, contact the school directly\./.test(a.html.contact), 'contact page has the safety line');
+  ok(/related to a student(&#39;|')s safety, please contact the school directly\./.test(a.html.contact), 'contact page has the safety line');
 
   // 2. Changing one link in config.ts updates every page that uses it
   const b = build((s) => set('volunteerFormUrl', "'https://example.org/test-volunteer-form'")(set('email', "'test@example.org'")(s)));
@@ -81,6 +81,7 @@ try {
   );
   ok(c.html.volunteer.includes(`${SCHOOL}, a TDSB high school in Toronto`) && c.html['how-it-works'].includes(SCHOOL), 'school name shown when showSchoolName is true');
   ok(/Co-Curricular Record/.test(c.html.about), 'recognition line shown when showRecognition is true');
+  ok(/please contact John Polanyi Collegiate Institute directly/.test(c.html.contact), 'safety line names the school when showSchoolName is true');
   ok(/class="stats"/.test(c.html.home), 'stats strip shown when a stat is above 0');
   ok(c.html.volunteer.includes('Free &lt;b&gt;&amp; quick'), 'config text is escaped safely in Markdown pages');
   ok(/<img[^>]+logo\.svg/.test(c.html.home), 'public/logo.svg replaces the wordmark when it exists');

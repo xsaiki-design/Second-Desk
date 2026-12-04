@@ -17,8 +17,9 @@ const s = data.sections ?? {};
     </div>
   </section>
 
-  <section class="section">
+  <section class="section" aria-labelledby="contact-heading">
     <div class="wrap narrow">
+      <h2 id="contact-heading">{s.contactHeading ?? 'Get in touch'}</h2>
       <dl class="contact-list">
         <div>
           <dt>{s.emailLabel ?? 'Email'}</dt>
@@ -26,7 +27,10 @@ const s = data.sections ?? {};
         </div>
         <div>
           <dt>{s.instagramLabel ?? 'Instagram'}</dt>
-          <dd><ContactLink kind="instagram" class="text-link" text="Second Desk on Instagram" /></dd>
+          <dd>
+            <ContactLink kind="instagram" class="text-link" text={s.instagramText ?? 'Second Desk on Instagram'} />
+            {s.instagramNote && <p class="form-note">{fill(s.instagramNote)}</p>}
+          </dd>
         </div>
       </dl>
       {data.safety && <p class="notice">{fill(data.safety)}</p>}
@@ -36,11 +40,16 @@ const s = data.sections ?? {};
   <section class="section section-sand" aria-labelledby="forms-heading">
     <div class="wrap narrow">
       <h2 id="forms-heading">{s.formsHeading ?? 'Forms'}</h2>
-      <div class="button-row">
-        <FormButton form="volunteer" label="Apply" />
-        <FormButton form="teacher" label="Request a TA" />
-      </div>
-      {s.formsNote && <p class="form-note">{fill(s.formsNote)}</p>}
+      <ul class="form-list">
+        <li>
+          <FormButton form="volunteer" label={s.volunteerFormLabel ?? 'Apply to be a TA'} />
+          {s.volunteerFormNote && <p class="form-note">{fill(s.volunteerFormNote)}</p>}
+        </li>
+        <li>
+          <FormButton form="teacher" label={s.teacherFormLabel ?? 'Request a TA'} />
+          {s.teacherFormNote && <p class="form-note">{fill(s.teacherFormNote)}</p>}
+        </li>
+      </ul>
     </div>
   </section>
 </Base>

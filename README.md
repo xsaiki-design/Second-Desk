@@ -54,6 +54,7 @@ Each file has two parts:
 
 Two words are filled in automatically from `src/config.ts`, so type them exactly as shown:
 
+- `{theSchool}` becomes "the school", or "John Polanyi Collegiate Institute" once `showSchoolName` is on.
 - `{school}` becomes "a TDSB high school in Toronto", or "John Polanyi Collegiate Institute, a TDSB high school in Toronto" once `showSchoolName` is on.
 - `{vscCost}` becomes whatever `vscCost` says in `config.ts`.
 
@@ -102,7 +103,7 @@ A public website can't hide a link: anyone can see it. So the sign-in check is a
 
 **Heads-up for the tracker:** the forms and tracker automation brief (in Drive) assumes Google Forms feeding the Google Sheet tracker. Microsoft Forms saves responses to an Excel file in OneDrive instead, so either copy new responses into the tracker by hand or adjust that brief before handing it to a coding agent.
 
-The wording under each button ("sign in with your UTORid / TDSB account") is in `volunteer.md`, `teachers.md` and `contact.md` as `signInNote` / `formsNote`.
+The wording under each button ("sign in with your UTORid / TDSB account") is in `volunteer.md` and `teachers.md` (`signInNote`) and `contact.md` (`volunteerFormNote`, `teacherFormNote`).
 
 ## Extras
 
