@@ -8,6 +8,6 @@ export async function page(id: string) {
   return {
     data: entry.data,
     /** The body as HTML, with {school} and other config words filled in. */
-    html: fill(entry.rendered?.html ?? ''),
+    html: fill(entry.rendered?.html ?? '', { html: true }),
   };
 }

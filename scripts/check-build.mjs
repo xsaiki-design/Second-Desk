@@ -10,6 +10,8 @@ const CONFIG = 'src/config.ts';
 const PAGES = ['', 'how-it-works', 'volunteer', 'teachers', 'about', 'contact'];
 const SCHOOL = 'John Polanyi Collegiate Institute';
 const original = fs.readFileSync(CONFIG, 'utf8');
+const logo = 'public/logo.svg';
+const hadLogo = fs.existsSync(logo);
 let failures = 0;
 
 const ok = (cond, msg) => {
@@ -68,15 +70,21 @@ try {
   ok(/<a class="button" href="https:\/\/example\.org\/test-volunteer-form">Apply now on Google Forms<\/a>/.test(b.html.volunteer), 'filled-in form link becomes a real button');
   ok(!b.all.includes('[VOLUNTEER FORM URL]'), 'old volunteer form placeholder gone everywhere');
 
-  // 3. Flags and stats on
+  ok(!/<img[^>]+logo\.svg/.test(a.html.home), 'text wordmark while there is no logo.svg');
+
+  // 3. Flags and stats on (and a stand-in logo)
+  if (!hadLogo) fs.writeFileSync(logo, '<svg xmlns="http://www.w3.org/2000/svg" width="10" height="10"/>');
   const c = build((s) =>
-    set('showSchoolName', 'true')(set('showRecognition', 'true')(set('volunteersPlaced', '12')(s))),
+    set('showSchoolName', 'true')(set('showRecognition', 'true')(set('volunteersPlaced', '12')(set('vscCost', "'Free <b>& quick'")(s)))),
   );
   ok(c.html.volunteer.includes(`${SCHOOL}, a TDSB high school in Toronto`), 'school name shown when showSchoolName is true');
   ok(/Co-Curricular Record/.test(c.html.about), 'recognition line shown when showRecognition is true');
   ok(/class="stats"/.test(c.html.home), 'stats strip shown when a stat is above 0');
+  ok(c.html.volunteer.includes('Free &lt;b&gt;&amp; quick'), 'config text is escaped safely in Markdown pages');
+  ok(/<img[^>]+logo\.svg/.test(c.html.home), 'public/logo.svg replaces the wordmark when it exists');
 } finally {
   fs.writeFileSync(CONFIG, original);
+  if (!hadLogo && fs.existsSync(logo)) fs.rmSync(logo);
   execSync('npx astro build', { stdio: 'ignore' });
 }
 

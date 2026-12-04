@@ -26,7 +26,7 @@ To build the finished site into the `dist/` folder:
 npm run build
 ```
 
-To check the site against the brief (one heading per page, no trackers, flags work, links come from `config.ts`, and so on):
+To check the site against the brief (type check, one heading per page, no trackers, flags work, links come from `config.ts`, and so on). It ends by listing what's still to fill in:
 
 ```bash
 npm run check
@@ -45,6 +45,7 @@ All page text lives in Markdown files in `src/content/`, one per page. You never
 | `teachers.md` | For teachers: intro, headings, the clearance line |
 | `about.md` | About: why it exists, mission, the recognition line |
 | `contact.md` | Contact: intro and the safety line |
+| `not-found.md` | The "page not found" page |
 
 Each file has two parts:
 
@@ -75,7 +76,16 @@ Everything else is in **`src/config.ts`**. Change a value there and every page t
 | `showSchoolName` | `false` says "a TDSB high school in Toronto". Set to `true` only after the principal approves naming the school |
 | `showRecognition` | Shows the Co-Curricular Record line on About. Set to `true` only once CCR recognition is approved |
 
+**Links not filled in yet:** while a form link, the email or the Instagram link is still a `[PLACEHOLDER]`, the site shows it as greyed-out "coming soon" text instead of a broken link. As soon as you put in the real value, it becomes a normal button or link.
+
 **Logo:** the header shows the text "Second Desk" until a file called `public/logo.svg` exists. Drop the logo in there and it is used automatically.
+
+## Extras
+
+- **QR codes for posters and flyers:** `npm run qr` makes SVG and PNG QR codes in `qr-codes/` for every link in `config.ts` that's filled in. Add the site's address to get one for the website too: `npm run qr -- https://xsaiki-design.github.io/Second-Desk/` (`qr-codes/website.svg` is already there).
+- **Printing:** any page prints as a clean black-on-white handout, with every FAQ answer showing and link addresses written out. This is handy for the clubs fair table.
+- **Sharing preview:** links to the site shared on Instagram, Discord or iMessage show `public/og-image.png` (wordmark and tagline). If the tagline or colours change, run `npm run images` to remake it and the home-screen icon (needs the Playwright browser: `npx playwright install chromium`).
+- **404 page, sitemap and robots.txt** are built automatically. The 404 text is in `src/content/not-found.md`.
 
 ## Deploying
 

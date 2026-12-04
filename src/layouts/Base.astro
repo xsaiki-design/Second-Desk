@@ -4,6 +4,7 @@ import '@fontsource/nunito-sans/latin-400.css';
 import '@fontsource/nunito-sans/latin-700.css';
 import '../styles/global.css';
 import fs from 'node:fs';
+import path from 'node:path';
 import { config } from '../config';
 import { url } from '../lib/site';
 import ContactLink from '../components/ContactLink.astro';
@@ -16,7 +17,8 @@ interface Props {
 }
 const { title, description, noindex = false } = Astro.props;
 const pageTitle = title === config.clubName ? title : `${title} · ${config.clubName}`;
-const hasLogo = fs.existsSync(new URL('../../public/logo.svg', import.meta.url));
+// Builds run from the project folder, so look for the logo there.
+const hasLogo = fs.existsSync(path.join(process.cwd(), 'public', 'logo.svg'));
 
 const nav = [
   { href: url('how-it-works'), label: 'How it works' },

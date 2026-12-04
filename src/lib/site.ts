@@ -17,10 +17,19 @@ export function school(): string {
  *   {school}   the partner school (follows showSchoolName)
  *   {vscCost}  what the Vulnerable Sector Check costs volunteers
  */
-export function fill(text: string): string {
+export function fill(text: string, { html = false } = {}): string {
+  const safe = (v: string) => (html ? escapeHtml(v) : v);
   return text
-    .replaceAll('{school}', school())
-    .replaceAll('{vscCost}', config.vscCost);
+    .replaceAll('{school}', safe(school()))
+    .replaceAll('{vscCost}', safe(config.vscCost));
+}
+
+function escapeHtml(value: string): string {
+  return value
+    .replaceAll('&', '&amp;')
+    .replaceAll('<', '&lt;')
+    .replaceAll('>', '&gt;')
+    .replaceAll('"', '&quot;');
 }
 
 export const mailto = () => `mailto:${config.email}`;
