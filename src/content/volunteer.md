@@ -2,7 +2,7 @@
 title: Become a TA
 description: Become a high school TA. Start with one hour a week alongside a teacher, and grow from there. Any U of T student can apply, any time of year.
 heading: Become a high school TA
-intro: Any University of Toronto student can join as a high school TA, at any time of year. You'll work alongside a teacher who asked for help, become part of the school's teaching community, and help students learn.
+intro: Any University of Toronto student can join as a high school TA, at any time of year. You'll work alongside a teacher, become part of the school's teaching community, and help students learn.
 sections:
   roleHeading: The TA role
   rulesHeading: Ground rules every TA follows
@@ -36,7 +36,7 @@ faq:
 
 ## How it works with your teacher
 
-You'll be matched with a teacher who asked for help, and we'll introduce you by email (with an optional short call) before your first day. Use that time to get to know each other: what the class is working on, when you'll come in, and where you can be most useful.
+You'll be matched with a teacher, and we'll introduce you by email (with an optional short call) before your first day. Use that time to get to know each other: what the class is working on, when you'll come in, and where you can be most useful.
 
 From then on, it's a working relationship. Keep talking with your teacher about what's going well, which students could use more help, and when an extra hand would make a difference. The teacher leads; you're the extra helper who knows the class.
 

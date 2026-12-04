@@ -35,7 +35,7 @@ Sources: the questions start from "Second Desk — Intake Forms (Draft)" in Driv
 
 **Form description** (paste into the description under the title):
 
-> Thanks for your interest in Second Desk! As a high school TA, you'll work alongside a teacher who asked for help, become part of the school's teaching community, and help students learn. It starts with 1 hour a week at the same time each week, and you and your teacher can build from there. This form takes about 5 minutes. No teaching experience needed.
+> Thanks for your interest in Second Desk! As a high school TA, you'll work alongside a teacher, become part of the school's teaching community, and help students learn. It starts with 1 hour a week at the same time each week, and you and your teacher can build from there. This form takes about 5 minutes. No teaching experience needed.
 >
 > Privacy: Second Desk at U of T collects this information to match TAs with teachers at our partner TDSB high school and to contact you about your placement. It is seen only by Second Desk's President and Placement Coordinator, and the relevant details (names and schedules) are shared with the matched teacher or TA and the school. We don't share it with anyone else or use it for anything else. We keep it while you're part of the program and delete it within one year after you leave. To see, correct or delete your information, email [PLACEMENTS EMAIL].
 
