@@ -84,6 +84,8 @@ Everything else is in **`src/config.ts`**. Change a value there and every page t
 
 ## Setting up the two forms (sign-in required)
 
+**Ready-made forms:** `docs/forms/` has a Word file for each form (upload with Microsoft Forms' **Quick import**) and `docs/forms/README.md` with every question, setting and paste-in text. The summary below explains why each form is set up the way it is.
+
 A public website can't hide a link: anyone can see it. So the sign-in check is a setting on each form, and the site only links to it. Each form must be made **inside the organization it checks for**.
 
 **Volunteer application: UTORid sign-in**
