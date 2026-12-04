@@ -1,0 +1,34 @@
+---
+import { getEntry } from 'astro:content';
+
+interface Props {
+  heading: string;
+  headingLevel?: 'h2' | 'h3';
+}
+const { heading, headingLevel = 'h2' } = Astro.props;
+const role = await getEntry('pages', 'role');
+if (!role) throw new Error('src/content/role.md is missing');
+const { doList = [], dontList = [], sections = {} } = role.data;
+const rows = Math.max(doList.length, dontList.length);
+const Heading = headingLevel;
+---
+
+<Heading id="role-heading">{heading}</Heading>
+<div class="table-scroll">
+  <table class="role-table" aria-labelledby="role-heading">
+    <thead>
+      <tr>
+        <th scope="col">{sections.doHeading ?? 'Volunteers do'}</th>
+        <th scope="col">{sections.dontHeading ?? "Volunteers don't"}</th>
+      </tr>
+    </thead>
+    <tbody>
+      {Array.from({ length: rows }, (_, i) => (
+        <tr>
+          <td>{doList[i] ?? ''}</td>
+          <td>{dontList[i] ?? ''}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>

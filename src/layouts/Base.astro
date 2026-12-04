@@ -1,0 +1,80 @@
+---
+import '@fontsource/domine/latin-700.css';
+import '@fontsource/nunito-sans/latin-400.css';
+import '@fontsource/nunito-sans/latin-700.css';
+import '../styles/global.css';
+import fs from 'node:fs';
+import { config } from '../config';
+import { url, mailto } from '../lib/site';
+
+interface Props {
+  title: string;
+  description: string;
+}
+const { title, description } = Astro.props;
+const pageTitle = title === config.clubName ? title : `${title} · ${config.clubName}`;
+const hasLogo = fs.existsSync(new URL('../../public/logo.svg', import.meta.url));
+
+const nav = [
+  { href: url('how-it-works'), label: 'How it works' },
+  { href: url('volunteer'), label: 'Volunteer' },
+  { href: url('teachers'), label: 'For teachers' },
+  { href: url('about'), label: 'About' },
+  { href: url('contact'), label: 'Contact' },
+];
+const here = Astro.url.pathname.replace(/\/?$/, '/');
+const canonical = new URL(Astro.url.pathname, Astro.site);
+---
+
+<!doctype html>
+<html lang="en-CA">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/favicon.svg`} type="image/svg+xml" />
+    <meta name="theme-color" content="#1F3A5F" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="wordmark" href={url()} aria-current={here === url() ? 'page' : undefined}>
+          {hasLogo ? (
+            <img src={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/logo.svg`} alt="Second Desk" height="40" />
+          ) : (
+            <span>Second Desk</span>
+          )}
+        </a>
+        <nav aria-label="Main">
+          <ul class="nav-list">
+            {nav.map((item) => (
+              <li>
+                <a href={item.href} aria-current={here === item.href ? 'page' : undefined}>{item.label}</a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p class="footer-name">{config.clubName}</p>
+        <ul class="footer-links">
+          <li><a href={mailto()}>Email: {config.email}</a></li>
+          <li><a href={config.instagramUrl}>Instagram</a></li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>

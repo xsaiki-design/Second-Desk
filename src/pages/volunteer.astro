@@ -1,0 +1,66 @@
+---
+import Base from '../layouts/Base.astro';
+import RoleTable from '../components/RoleTable.astro';
+import FormButton from '../components/FormButton.astro';
+import { page } from '../lib/content';
+import { url, fill } from '../lib/site';
+
+const { data, html } = await page('volunteer');
+const s = data.sections ?? {};
+---
+
+<Base title={data.title} description={fill(data.description)}>
+  <section class="page-head">
+    <div class="wrap">
+      <h1>{data.heading}</h1>
+      {data.intro && <p class="lede">{fill(data.intro)}</p>}
+      <div class="button-row">
+        <FormButton form="volunteer" label="Apply now" />
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap narrow prose" set:html={html} />
+  </section>
+
+  <section class="section section-sand" aria-labelledby="role-heading">
+    <div class="wrap narrow">
+      <RoleTable heading={s.roleHeading ?? 'The volunteer role'} />
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="rules-heading">
+    <div class="wrap narrow">
+      <h2 id="rules-heading">{s.rulesHeading ?? 'Ground rules'}</h2>
+      <ul class="checklist">
+        {(data.groundRules ?? []).map((rule) => <li>{fill(rule)}</li>)}
+      </ul>
+      {s.stepsLink && <p><a class="text-link" href={url('how-it-works')}>{s.stepsLink}</a></p>}
+    </div>
+  </section>
+
+  <section class="section section-sand" aria-labelledby="faq-heading">
+    <div class="wrap narrow">
+      <h2 id="faq-heading">{s.faqHeading ?? 'Questions'}</h2>
+      <div class="faq">
+        {(data.faq ?? []).map((item) => (
+          <details>
+            <summary>{item.question}</summary>
+            <p>{fill(item.answer)}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="apply-heading">
+    <div class="wrap narrow">
+      <h2 id="apply-heading">{s.applyHeading ?? 'Apply now'}</h2>
+      {s.applyText && <p>{fill(s.applyText)}</p>}
+      <div class="button-row">
+        <FormButton form="volunteer" label="Apply now" />
+      </div>
+    </div>
+  </section>
+</Base>

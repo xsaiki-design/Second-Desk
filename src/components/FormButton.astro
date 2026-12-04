@@ -1,0 +1,14 @@
+---
+// A button that links out to one of the club's forms. The label always says
+// where it goes, e.g. "Apply now on Google Forms".
+import { config } from '../config';
+
+interface Props {
+  form: 'volunteer' | 'teacher';
+  label: string;
+}
+const { form, label } = Astro.props;
+const href = form === 'volunteer' ? config.volunteerFormUrl : config.teacherFormUrl;
+---
+
+<a class="button" href={href}>{label} on {config.formProvider}</a>

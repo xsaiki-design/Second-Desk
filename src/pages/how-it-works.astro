@@ -1,0 +1,42 @@
+---
+import Base from '../layouts/Base.astro';
+import StepFlow from '../components/StepFlow.astro';
+import { page } from '../lib/content';
+import { url, fill } from '../lib/site';
+
+const { data } = await page('how-it-works');
+const s = data.sections ?? {};
+---
+
+<Base title={data.title} description={fill(data.description)}>
+  <section class="page-head">
+    <div class="wrap">
+      <h1>{data.heading}</h1>
+      {data.intro && <p class="lede">{fill(data.intro)}</p>}
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="volunteer-steps">
+    <div class="wrap">
+      <h2 id="volunteer-steps">{s.volunteerHeading ?? 'For volunteers'}</h2>
+      <StepFlow steps={data.volunteerSteps ?? []} label={s.volunteerHeading ?? 'For volunteers'} />
+    </div>
+  </section>
+
+  <section class="section section-sand" aria-labelledby="teacher-steps">
+    <div class="wrap">
+      <h2 id="teacher-steps">{s.teacherHeading ?? 'For teachers'}</h2>
+      <StepFlow steps={data.teacherSteps ?? []} label={s.teacherHeading ?? 'For teachers'} variant="four" />
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="cta-heading">
+    <div class="wrap">
+      <h2 id="cta-heading">{s.ctaHeading ?? 'Ready to start?'}</h2>
+      <div class="button-row">
+        <a class="button" href={url('volunteer')}>Volunteer with us</a>
+        <a class="button button-secondary" href={url('teachers')}>Request a volunteer</a>
+      </div>
+    </div>
+  </section>
+</Base>

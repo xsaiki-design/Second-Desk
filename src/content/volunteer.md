@@ -1,0 +1,44 @@
+---
+title: Volunteer
+description: Volunteer as a TA in a high school classroom for at least 1 hour a week. Any UofT student can apply, at any time of year.
+heading: Volunteer with Second Desk
+intro: Any University of Toronto student can volunteer, joining at any time of year. You'll help in a high school classroom, matched with a teacher who asked for help.
+sections:
+  roleHeading: The volunteer role
+  rulesHeading: Ground rules every volunteer follows
+  faqHeading: Questions
+  applyHeading: Apply now
+  applyText: Applications are open year-round.
+  stepsLink: See every step, from applying to your first day
+groundRules:
+  - Never be alone with a student.
+  - No personal contact or social media with students.
+  - Follow the teacher's direction.
+  - Keep student information confidential.
+  - Dress appropriately and be on time.
+  - Be careful in conversations, since things are easily taken out of context.
+  - Tell the teacher right away if a student says something worrying.
+faq:
+  - question: Do I need teaching experience?
+    answer: No. Orientation and the intro session cover what you need.
+  - question: How much time is it?
+    answer: At least 1 hour a week, same time every week, plus travel. More if you and your teacher want.
+  - question: What's the police check?
+    answer: A Level 3 Vulnerable Sector Check, required by the TDSB. We walk you through it.
+  - question: Can I start mid-semester?
+    answer: Yes. Applications are open year-round.
+  - question: Can I choose my subject?
+    answer: Tell us what you're comfortable with; we match on availability and fit.
+  - question: Does it count for anything?
+    answer: You can get an hours letter.
+---
+
+## The commitment
+
+- **Where:** {school}.
+- **Minimum:** 1 hour a week, at the same time each week (morning or afternoon), covering at least one class period.
+- **Beyond the minimum:** you can arrange extra visits directly with teachers: other classes, periods, teachers or subjects.
+- **Before you start:** a Level 3 Vulnerable Sector Check (required by the TDSB), orientation, and an intro session at the school.
+- **Cost:** {vscCost}
+
+The weekly hour is a starting point, not a limit.

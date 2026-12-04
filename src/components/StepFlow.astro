@@ -1,0 +1,27 @@
+---
+// A numbered list of steps. The arrows are decoration only (aria-hidden):
+// the order comes from the <ol> itself.
+interface Props {
+  steps: { title: string; text: string }[];
+  label: string;
+  variant?: 'nine' | 'four';
+}
+const { steps, label, variant = 'nine' } = Astro.props;
+---
+
+<ol class:list={['steps', `steps-${variant}`]} aria-label={label}>
+  {steps.map((step, i) => (
+    <li class="step">
+      <div class="step-card">
+        <span class="step-num" aria-hidden="true">{i + 1}</span>
+        <h3 class="step-title"><span class="visually-hidden">Step {i + 1}: </span>{step.title}</h3>
+        {step.text && <p>{step.text}</p>}
+      </div>
+      {i < steps.length - 1 && (
+        <svg class="step-arrow" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28">
+          <path d="M4 12h14M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      )}
+    </li>
+  ))}
+</ol>

@@ -1,0 +1,647 @@
+/* Second Desk — global styles. Colours and fonts come from the brand brief. */
+
+:root {
+  --navy: #1f3a5f;
+  --yellow: #f2b84b;
+  --off-white: #faf7f0;
+  --sand: #efe9dc;
+  --white: #ffffff;
+  --navy-soft: #3d5677; /* secondary text on light backgrounds (AA contrast) */
+
+  --font-heading: 'Domine', Georgia, serif;
+  --font-body: 'Nunito Sans', Arial, sans-serif;
+
+  --max: 1040px;
+  --narrow: 760px;
+  --gap: clamp(1rem, 3vw, 2rem);
+  --space: clamp(3rem, 8vw, 5.5rem);
+  --radius: 14px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--off-white);
+  color: var(--navy);
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 0.6em;
+}
+
+h1 {
+  font-size: clamp(2.1rem, 6vw, 3.4rem);
+  letter-spacing: -0.01em;
+}
+
+h2 {
+  font-size: clamp(1.5rem, 3.5vw, 2rem);
+}
+
+h3 {
+  font-size: 1.15rem;
+}
+
+p {
+  margin: 0 0 1em;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Visible focus ring everywhere */
+:focus-visible {
+  outline: 3px solid var(--navy);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.site-header :focus-visible,
+.site-footer :focus-visible {
+  outline-color: var(--yellow);
+}
+
+main:focus {
+  outline: none;
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -10rem;
+  z-index: 10;
+  background: var(--yellow);
+  color: var(--navy);
+  font-weight: 700;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+.wrap {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 var(--gap);
+}
+
+.wrap.narrow {
+  max-width: calc(var(--narrow) + 2 * var(--gap));
+}
+
+/* Header */
+.site-header {
+  background: var(--navy);
+  color: var(--white);
+}
+
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.wordmark {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.4rem;
+  text-decoration: none;
+  color: var(--white);
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.wordmark span {
+  border-bottom: 4px solid var(--yellow);
+  line-height: 1.1;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-list a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 700;
+  border-bottom: 3px solid transparent;
+}
+
+.nav-list a:hover {
+  border-bottom-color: rgba(242, 184, 75, 0.6);
+}
+
+.nav-list a[aria-current='page'] {
+  border-bottom-color: var(--yellow);
+}
+
+/* Sections */
+.hero {
+  padding: var(--space) 0 calc(var(--space) * 0.8);
+}
+
+.hero h1 {
+  max-width: 16ch;
+}
+
+.page-head {
+  padding: calc(var(--space) * 0.8) 0 calc(var(--space) * 0.4);
+}
+
+.lede {
+  font-size: clamp(1.15rem, 2.4vw, 1.35rem);
+  max-width: 40em;
+}
+
+.section {
+  padding: calc(var(--space) * 0.7) 0;
+}
+
+.section-sand {
+  background: var(--sand);
+}
+
+.prose h2 {
+  margin-top: 1.5em;
+}
+
+.prose h2:first-child {
+  margin-top: 0;
+}
+
+.prose ul {
+  padding-left: 1.25rem;
+}
+
+.prose li {
+  margin-bottom: 0.5em;
+}
+
+.prose li::marker {
+  color: var(--navy);
+}
+
+.text-link {
+  font-weight: 700;
+  text-decoration-color: var(--yellow);
+  text-decoration-thickness: 3px;
+  text-underline-offset: 4px;
+}
+
+.text-link:hover {
+  text-decoration-color: var(--navy);
+}
+
+/* Buttons: yellow with navy text */
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+  margin-top: 1.75rem;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0.75rem 1.4rem;
+  background: var(--yellow);
+  color: var(--navy);
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 999px;
+  border: 2px solid var(--yellow);
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.button:hover {
+  background: #f6c96f;
+  border-color: var(--navy);
+}
+
+/* Cards */
+.cards {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--gap);
+  grid-template-columns: 1fr;
+}
+
+.card {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 1.5rem 1.5rem 1.25rem;
+  border-top: 6px solid var(--yellow);
+  box-shadow: 0 1px 3px rgba(31, 58, 95, 0.08);
+}
+
+.card-title {
+  font-size: 1.3rem;
+}
+
+.card p:last-child {
+  margin-bottom: 0;
+}
+
+/* Stats */
+.stats-heading {
+  font-size: 1.25rem;
+}
+
+.stats {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--gap);
+  grid-template-columns: 1fr;
+}
+
+.stats li {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-value {
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 5vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+/* Step flow: one column with down arrows on phones; rows with right arrows on wider screens */
+.steps {
+  list-style: none;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0;
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.step-card {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 1.25rem 1.25rem 1rem 4.25rem;
+  box-shadow: 0 1px 3px rgba(31, 58, 95, 0.08);
+}
+
+.step-num {
+  position: absolute;
+  left: 1.1rem;
+  top: 1.1rem;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  background: var(--yellow);
+  color: var(--navy);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+}
+
+.step-title {
+  font-size: 1.1rem;
+  margin: 0.3rem 0 0.4rem;
+}
+
+.step-card p {
+  margin: 0;
+}
+
+.step-arrow {
+  color: var(--yellow);
+  transform: rotate(90deg);
+  margin: 0.5rem 0;
+  flex: none;
+}
+
+/* Tables */
+.table-scroll {
+  overflow-x: auto;
+}
+
+.role-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: var(--white);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.role-table th,
+.role-table td {
+  text-align: left;
+  vertical-align: top;
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid var(--sand);
+  width: 50%;
+}
+
+.role-table thead th {
+  font-family: var(--font-heading);
+  background: var(--navy);
+  color: var(--white);
+}
+
+.role-table thead th:first-child {
+  border-bottom: 4px solid var(--yellow);
+}
+
+.role-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+/* Ground rules */
+.checklist {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem;
+}
+
+.checklist li {
+  position: relative;
+  padding-left: 2rem;
+  margin-bottom: 0.65rem;
+}
+
+.checklist li::before {
+  content: '';
+  position: absolute;
+  left: 0.2rem;
+  top: 0.5em;
+  width: 0.8rem;
+  height: 0.8rem;
+  border-radius: 3px;
+  background: var(--yellow);
+}
+
+/* FAQ */
+.faq details {
+  background: var(--white);
+  border-radius: 10px;
+  margin-bottom: 0.75rem;
+}
+
+.faq summary {
+  cursor: pointer;
+  font-weight: 700;
+  padding: 1rem 1.25rem;
+  min-height: 48px;
+  list-style-position: inside;
+}
+
+.faq summary::marker {
+  color: var(--navy);
+}
+
+.faq details[open] summary {
+  border-bottom: 1px solid var(--sand);
+}
+
+.faq details p {
+  padding: 0.85rem 1.25rem 1rem;
+  margin: 0;
+}
+
+/* About */
+.exec {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.exec li {
+  background: var(--white);
+  border-radius: 10px;
+  padding: 0.9rem 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  justify-content: space-between;
+}
+
+.exec-name {
+  font-weight: 700;
+}
+
+.exec-role {
+  color: var(--navy-soft);
+}
+
+.recognition {
+  border-left: 5px solid var(--yellow);
+  padding-left: 1rem;
+}
+
+/* Contact */
+.contact-list {
+  margin: 0 0 2rem;
+  display: grid;
+  gap: 1.25rem;
+}
+
+.contact-list dt {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.15rem;
+}
+
+.contact-list dd {
+  margin: 0.25rem 0 0;
+  overflow-wrap: anywhere;
+}
+
+.notice {
+  background: var(--white);
+  border-left: 5px solid var(--yellow);
+  border-radius: 6px;
+  padding: 1rem 1.25rem;
+  font-weight: 700;
+}
+
+/* Footer */
+.site-footer {
+  background: var(--navy);
+  color: var(--white);
+  padding: 2.5rem 0;
+}
+
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 2rem;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.footer-name {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  margin: 0;
+}
+
+.footer-links {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--white);
+  overflow-wrap: anywhere;
+}
+
+/* Tablet: two columns */
+@media (min-width: 600px) {
+  .cards,
+  .stats {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .steps {
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 2.75rem;
+    row-gap: 1.5rem;
+  }
+
+  .step {
+    position: relative;
+    align-items: stretch;
+  }
+
+  .step-arrow {
+    position: absolute;
+    right: -2.35rem;
+    top: 50%;
+    margin: -14px 0 0;
+    transform: none;
+  }
+
+  /* No arrow at the end of a row: the numbers carry the order to the next row */
+  .steps .step:nth-child(2n) .step-arrow {
+    display: none;
+  }
+}
+
+/* Cards stack on small tablets if three columns get too tight */
+@media (min-width: 600px) and (max-width: 759px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Desktop: three columns for the nine volunteer steps, four for the teacher steps */
+@media (min-width: 960px) {
+  .steps-nine {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .steps-nine .step:nth-child(2n) .step-arrow {
+    display: block;
+  }
+
+  .steps-nine .step:nth-child(3n) .step-arrow {
+    display: none;
+  }
+
+  .steps-four {
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: 2.5rem;
+  }
+
+  .steps-four .step:nth-child(2n) .step-arrow {
+    display: block;
+  }
+
+  .steps-four .step:last-child .step-arrow {
+    display: none;
+  }
+
+  .steps-four .step-card {
+    padding: 4rem 1.25rem 1.1rem;
+  }
+
+  .steps-four .step-num {
+    left: 1.25rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}

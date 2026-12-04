@@ -1,0 +1,40 @@
+---
+import Base from '../layouts/Base.astro';
+import { page } from '../lib/content';
+import { config } from '../config';
+import { fill } from '../lib/site';
+
+const { data, html } = await page('about');
+const s = data.sections ?? {};
+---
+
+<Base title={data.title} description={fill(data.description)}>
+  <section class="page-head">
+    <div class="wrap">
+      <h1>{data.heading}</h1>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap narrow prose" set:html={html} />
+    {config.showRecognition && data.recognition && (
+      <div class="wrap narrow prose">
+        <p class="recognition">{fill(data.recognition)}</p>
+      </div>
+    )}
+  </section>
+
+  <section class="section section-sand" aria-labelledby="exec-heading">
+    <div class="wrap narrow">
+      <h2 id="exec-heading">{s.execHeading ?? 'Exec team'}</h2>
+      <ul class="exec">
+        {config.exec.map((person) => (
+          <li>
+            <span class="exec-name">{person.name}</span>
+            {person.role && <span class="exec-role">{person.role}</span>}
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+</Base>

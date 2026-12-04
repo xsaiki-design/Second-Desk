@@ -1,0 +1,67 @@
+---
+import Base from '../layouts/Base.astro';
+import { page } from '../lib/content';
+import { config } from '../config';
+import { url, fill, hasStats } from '../lib/site';
+
+const { data } = await page('home');
+const s = data.sections ?? {};
+const labels = data.statLabels;
+const stats = [
+  { value: config.stats.volunteersPlaced, label: labels?.volunteersPlaced ?? 'volunteers placed' },
+  { value: config.stats.hours, label: labels?.hours ?? 'hours' },
+  { value: config.stats.teachers, label: labels?.teachers ?? 'teachers' },
+];
+---
+
+<Base title={data.title} description={fill(data.description)}>
+  <section class="hero">
+    <div class="wrap">
+      <h1>{data.heading}</h1>
+      {data.intro && <p class="lede">{fill(data.intro)}</p>}
+      <div class="button-row">
+        <a class="button" href={url('volunteer')}>Volunteer with us</a>
+        <a class="button button-secondary" href={url('teachers')}>Request a volunteer</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-label="At a glance">
+    <div class="wrap">
+      <ul class="cards">
+        {(data.cards ?? []).map((card) => (
+          <li class="card">
+            <h2 class="card-title">{card.title}</h2>
+            <p>{fill(card.text)}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  {hasStats() && (
+    <section class="section section-sand" aria-labelledby="stats-heading">
+      <div class="wrap">
+        <h2 id="stats-heading" class="stats-heading">{data.statsHeading}</h2>
+        <ul class="stats">
+          {stats.map((stat) => (
+            <li>
+              <span class="stat-value">{stat.value.toLocaleString('en-CA')}</span>
+              <span class="stat-label">{stat.label}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )}
+
+  {s.openHeading && (
+    <section class:list={['section', { 'section-sand': !hasStats() }]} aria-labelledby="open-heading">
+      <div class="wrap narrow">
+        <h2 id="open-heading">{s.openHeading}</h2>
+        {s.openText && <p>{fill(s.openText)}</p>}
+        <p><a class="text-link" href={url('how-it-works')}>{s.openLink ?? 'How it works'}</a></p>
+      </div>
+    </section>
+  )}
+</Base>
