@@ -8,7 +8,7 @@ const { data } = await page('home');
 const s = data.sections ?? {};
 const labels = data.statLabels;
 const stats = [
-  { value: config.stats.volunteersPlaced, label: labels?.volunteersPlaced ?? 'volunteers placed' },
+  { value: config.stats.volunteersPlaced, label: labels?.volunteersPlaced ?? 'TAs placed' },
   { value: config.stats.hours, label: labels?.hours ?? 'hours' },
   { value: config.stats.teachers, label: labels?.teachers ?? 'teachers' },
 ];
@@ -21,7 +21,7 @@ const stats = [
       {data.intro && <p class="lede">{fill(data.intro)}</p>}
       <div class="button-row">
         <a class="button" href={url('volunteer')}>Volunteer with us</a>
-        <a class="button button-secondary" href={url('teachers')}>Request a volunteer</a>
+        <a class="button button-secondary" href={url('teachers')}>Request a TA</a>
       </div>
     </div>
   </section>

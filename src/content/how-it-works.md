@@ -1,15 +1,15 @@
 ---
 title: How it works
-description: The steps from joining Second Desk to your first day in a high school classroom, and how teachers request a volunteer.
+description: The steps from joining Second Desk to your first day as a high school TA, and how teachers request a TA.
 heading: How it works
-intro: Second Desk takes volunteers year-round, trains them, and introduces each one to a named teacher before they start.
+intro: Second Desk takes new TAs year-round, trains them, and introduces each one to a named teacher before they start.
 sections:
-  volunteerHeading: For volunteers
+  volunteerHeading: For TAs
   teacherHeading: For teachers
   ctaHeading: Ready to start?
 volunteerSteps:
   - title: Join the club
-    text: Join Second Desk and opt into the volunteer program.
+    text: Join Second Desk and opt into the high school TA program.
   - title: Apply
     text: Fill in a short form. The club reviews applications.
   - title: Get a Level 3 Vulnerable Sector Check
@@ -17,7 +17,7 @@ volunteerSteps:
   - title: Complete orientation
     text: What the role is and isn't, how to behave around students, and how to work with teachers.
   - title: Intro session at the school
-    text: An officer gives you a tour, gets you caught up, and you shadow a current volunteer in class.
+    text: An officer gives you a tour, gets you caught up, and you shadow a current TA in class.
   - title: Get matched
     text: Club officers match you with a teacher, based on availability.
   - title: Meet your teacher
@@ -29,10 +29,10 @@ volunteerSteps:
 teacherSteps:
   - title: Opt in
     text: Opt in to the program.
-  - title: Request volunteers
-    text: Request volunteers for any class and period, and say how many you'd like.
+  - title: Request TAs
+    text: Request TAs for any class and period, and say how many you'd like.
   - title: Get matched
-    text: Requests go into one master schedule, and club officers match volunteers to them.
-  - title: Meet your volunteer
-    text: Meet your volunteer by email before their first visit.
+    text: Requests go into one master schedule, and club officers match TAs to them.
+  - title: Meet your TA
+    text: Meet your TA by email before their first visit.
 ---

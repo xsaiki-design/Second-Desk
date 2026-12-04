@@ -1,7 +1,7 @@
 ---
-title: The volunteer role
-description: What volunteers do and don't do. Shown on the Volunteer and For teachers pages.
-heading: What volunteers do and don't do
+title: The TA role
+description: What TAs do and don't do. Shown on the Volunteer and For teachers pages.
+heading: What TAs do and don't do
 doList:
   - Offer help to students who are stuck
   - Encourage students to engage with the material
@@ -11,6 +11,6 @@ dontList:
   - Force students to pay attention
   - Change the lesson or set their own work
 sections:
-  doHeading: Volunteers do
-  dontHeading: Volunteers don't
+  doHeading: TAs do
+  dontHeading: TAs don't
 ---

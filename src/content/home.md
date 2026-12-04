@@ -12,7 +12,7 @@ cards:
     text: Orientation and an intro session at the school cover what you need. No teaching experience required.
 statsHeading: So far
 statLabels:
-  volunteersPlaced: volunteers placed
+  volunteersPlaced: TAs placed
   hours: hours in classrooms
   teachers: teachers supported
 sections:

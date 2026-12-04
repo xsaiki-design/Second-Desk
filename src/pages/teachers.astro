@@ -17,7 +17,7 @@ const s = data.sections ?? {};
       <h1>{data.heading}</h1>
       {data.intro && <p class="lede">{fill(data.intro)}</p>}
       <div class="button-row">
-        <FormButton form="teacher" label="Request a volunteer" />
+        <FormButton form="teacher" label="Request a TA" />
       </div>
       {s.signInNote && <p class="form-note">{fill(s.signInNote)}</p>}
     </div>
@@ -32,22 +32,22 @@ const s = data.sections ?? {};
 
   <section class="section section-sand" aria-labelledby="role-heading">
     <div class="wrap narrow">
-      <RoleTable heading={s.roleHeading ?? "What volunteers do and don't do"} />
+      <RoleTable heading={s.roleHeading ?? "What TAs do and don't do"} />
     </div>
   </section>
 
   <section class="section" aria-labelledby="clearance-heading">
     <div class="wrap narrow">
-      <h2 id="clearance-heading">{s.clearanceHeading ?? 'Before a volunteer starts'}</h2>
+      <h2 id="clearance-heading">{s.clearanceHeading ?? 'Before a TA starts'}</h2>
       {data.clearance && <p>{fill(data.clearance)}</p>}
     </div>
   </section>
 
   <section class="section section-sand" aria-labelledby="request-heading">
     <div class="wrap narrow">
-      <h2 id="request-heading">{s.requestHeading ?? 'Request a volunteer'}</h2>
+      <h2 id="request-heading">{s.requestHeading ?? 'Request a TA'}</h2>
       <div class="button-row">
-        <FormButton form="teacher" label="Request a volunteer" />
+        <FormButton form="teacher" label="Request a TA" />
       </div>
       {s.signInNote && <p class="form-note">{fill(s.signInNote)}</p>}
     </div>
