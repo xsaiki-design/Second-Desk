@@ -29,7 +29,7 @@ faq:
   - question: Can I start mid-semester?
     answer: "Yes! Unlike programs that only recruit once a year, Second Desk is open to all U of T students at any point in the semester. Whenever you're ready to get involved, we'll get you onboarded and matched with a host teacher."
   - question: What subjects can I help with?
-    answer: "When you apply, you'll let us know which subjects you feel comfortable supporting. Teachers across the school can request TAs for any class, and we'll match you based on your weekly availability and subject fit. Remember, the teacher leads the lesson. Your role is to help and teach students: circulate, encourage them, and explain concepts when they get stuck. Once you're part of the school community, you're welcome to teach across different subjects and classrooms, and to take the initiative to mentor students in the areas you care about most."
+    answer: "When you apply, you'll let us know which subjects you feel comfortable supporting. Teachers across the school can request TAs for any class, and we'll match you based on your weekly availability and subject fit. Your role is to help and teach students: circulate, encourage them, and explain concepts when they get stuck. Once you're part of the school community, you're welcome to teach across different subjects and classrooms, and to take the initiative to mentor students in the areas you care about most."
   - question: Does it count for anything?
     answer: "Yes. We're happy to provide a volunteer hours letter on request. More than that, it's a meaningful way to build real working relationships with educators, gain hands-on classroom experience, and be a positive presence for students in your local Toronto community."
 ---
