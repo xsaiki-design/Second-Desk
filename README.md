@@ -8,7 +8,7 @@ All messaging about the club, including this site, the forms, posters, slides an
 
 ---
 
-A small static website that gets UofT students to apply as volunteers and teachers to request one. Both actions link out to forms that require a sign-in: UTORid for volunteers, a TDSB account for teachers. The site collects no personal data and uses no cookies, analytics or third-party scripts.
+A small static website that gets UofT students to apply as volunteers and teachers to request one. Both actions link out to open Microsoft Forms. The site collects no personal data and uses no cookies, analytics or third-party scripts.
 
 **Public URL:** [NOT DEPLOYED YET] (it will be https://xsaiki-design.github.io/Second-Desk/ once GitHub Pages is switched on, see "Deploying" below)
 
@@ -90,30 +90,22 @@ Everything else is in **`src/config.ts`**. Change a value there and every page t
 
 **Logo:** the header shows the text "Second Desk" until a file called `public/logo.svg` exists. Drop the logo in there and it is used automatically.
 
-## Setting up the two forms (sign-in required)
+## Setting up the two forms
 
-**Ready-made forms:** `docs/forms/` has a Word file for each form (upload with Microsoft Forms' **Quick import**) and `docs/forms/README.md` with every question, setting and paste-in text. The summary below explains why each form is set up the way it is.
+Both forms are open Microsoft Forms ("Anyone can respond"), so nobody has to sign in. Make them with a club Microsoft account, not a personal one, so they stay with the club.
 
-A public website can't hide a link: anyone can see it. So the sign-in check is a setting on each form, and the site only links to it. Each form must be made **inside the organization it checks for**.
+**Ready-made forms:** `docs/forms/README.md` has the Copilot-ready text for both forms, plus every question, setting and thank-you message. The questions follow the core pillar: the weekly hour is a minimum, and the form invites TAs to come in more.
 
-**Volunteer application: UTORid sign-in**
+1. Create each form (paste the text into **Draft with Copilot**, or use **Quick import**), then check the questions against `docs/forms/README.md`.
+2. Open **⋯ → Settings → Who can fill out this form** and choose **Anyone can respond**.
+3. Click **Collect responses**, copy each link, and paste them into `volunteerFormUrl` and `teacherFormUrl` in `src/config.ts`.
+4. Test each link in a private window. It should open without asking anyone to sign in.
 
-1. Sign in at office.com with a UofT account (UTORid) and open **Forms**. Create the form with the questions from "Second Desk — Intake Forms (Draft)" and the privacy notice.
-2. Open **⋯ → Settings → Who can fill out this form** and choose **Only people in my organization can respond**. Anyone opening the link now has to sign in with a UTORid first.
-3. Click **Collect responses**, copy the link, and paste it into `volunteerFormUrl` in `src/config.ts`.
-4. Test it: open the link in a private window. It should ask for a UofT sign-in, and a personal account should be refused.
-
-**Teacher request: TDSB sign-in**
-
-1. Someone with a TDSB account creates the form in that account: Microsoft Forms (office.com) or, if the board uses it, Google Forms.
-2. Restrict it to the TDSB: in Microsoft Forms, **Only people in my organization can respond**; in Google Forms, **Settings → Responses → Restrict to users in TDSB**. If that option is missing, the account can't restrict the form, so ask a staff contact to make it.
-3. Paste the link into `teacherFormUrl`, and set `teacherFormProvider` to `'Microsoft Forms'` or `'Google Forms'` to match.
-4. Test it in a private window with a non-TDSB account: it should be refused.
-5. "People in my organization" may include TDSB students as well as staff, depending on the board's setup. Keep the school and role questions on the form, and review every request before matching.
+Because the forms are open, anyone can submit them. The volunteer form asks for a U of T email, and the coordinator checks it during the short chat with each applicant.
 
 **Heads-up for the tracker:** the forms and tracker automation brief (in Drive) assumes Google Forms feeding the Google Sheet tracker. Microsoft Forms saves responses to an Excel file in OneDrive instead, so either copy new responses into the tracker by hand or adjust that brief before handing it to a coding agent.
 
-The wording under each button ("sign in with your UTORid / TDSB account") is in `volunteer.md` and `teachers.md` (`signInNote`) and `contact.md` (`volunteerFormNote`, `teacherFormNote`).
+The wording under each button is in `volunteer.md` and `teachers.md` (`signInNote`) and `contact.md` (`volunteerFormNote`, `teacherFormNote`).
 
 ## Extras
 

@@ -8,18 +8,16 @@ export const config = {
   clubName: 'Second Desk at U of T',
 
   /**
-   * Volunteer application form. Made in Microsoft Forms with a UofT account and
-   * set to "Only people in my organization can respond", so applicants must
-   * sign in with their UTORid before the form opens (see README).
+   * Volunteer application form. Made in Microsoft Forms with a club account and
+   * set to "Anyone can respond" (no sign-in). It asks for a U of T email (see README).
    */
   volunteerFormUrl: '[VOLUNTEER FORM URL]',
   /** Used in the button label: "Apply now on Microsoft Forms". */
   volunteerFormProvider: 'Microsoft Forms',
 
   /**
-   * Teacher request form. Made by a TDSB staff member in their TDSB account and
-   * limited to people in the TDSB, so teachers must sign in with their TDSB
-   * account first (see README).
+   * Teacher request form. Made in Microsoft Forms with a club account and set to
+   * "Anyone can respond" (no sign-in). It asks for a TDSB email (see README).
    */
   teacherFormUrl: '[TEACHER FORM URL]',
   /** Used in the button label. Change to 'Google Forms' if the TDSB form is a Google Form. */

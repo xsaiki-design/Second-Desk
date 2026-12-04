@@ -57,9 +57,9 @@ try {
   const formLabel = /on (Microsoft|Google) Forms( \(link coming soon\))?<\/(a|span)>/;
   ok(formLabel.test(a.html.volunteer) && formLabel.test(a.html.teachers), 'form links say where they go');
   ok(!/href="\[|href="mailto:\[/.test(a.all), 'no broken links to [PLACEHOLDERS]');
-  ok(/sign in with your UTORid/.test(a.html.volunteer), 'volunteer page says the form needs a UTORid sign-in');
+  ok(/U of T email/.test(a.html.volunteer), 'volunteer page says to apply with a U of T email');
   ok(!/John Polanyi|JPCI/.test(a.all), 'no school name or JPCI anywhere while showSchoolName is false');
-  ok(/sign in with your TDSB account/.test(a.html.teachers), 'teachers page says the form needs a TDSB sign-in');
+  ok(/TDSB email/.test(a.html.teachers), 'teachers page says to request with a TDSB email');
   ok(fs.existsSync('dist/404.html') && /Page not found/.test(fs.readFileSync('dist/404.html', 'utf8')), '404 page built');
   ok((fs.readFileSync('dist/sitemap.xml', 'utf8').match(/<loc>/g) || []).length === 6, 'sitemap lists the six pages');
   ok(Object.values(a.html).every((h) => /property="og:image"/.test(h)), 'every page has a share preview image');

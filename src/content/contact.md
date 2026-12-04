@@ -11,8 +11,8 @@ sections:
   instagramNote: Follow along for club updates, orientation dates, and community highlights.
   formsHeading: Ready to jump in?
   volunteerFormLabel: Apply to be a TA
-  volunteerFormNote: "For U of T students: you'll be prompted to sign in with your UTORid."
+  volunteerFormNote: "For all U of T students, at any point in the semester. Use your U of T email."
   teacherFormLabel: Request a TA
-  teacherFormNote: "For TDSB staff: you'll be prompted to sign in with your TDSB account."
+  teacherFormNote: "For teachers at the school. Use your TDSB email."
 safety: "For anything urgent or related to a student's safety, please contact {theSchool} directly."
 ---

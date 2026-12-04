@@ -2,7 +2,7 @@
 title: How it works
 description: How U of T students become high school TAs with Second Desk, and how teachers welcome a TA into their classroom.
 heading: How it works
-intro: "Second Desk connects U of T students with teachers at {school}, not just to fill a slot, but to become part of the school's teaching community. We welcome new TAs year-round, prepare you for the classroom, and pair you directly with a teacher so you can work together to support students."
+intro: "Second Desk connects U of T students with teachers and educators at {school}, not just to fill a slot, but to teach and mentor students as part of the school's teaching community. We welcome new TAs at any point in the semester, prepare you for the classroom, and pair you directly with a host teacher. You start with one fixed hour a week, and from there the schedule is yours."
 sections:
   volunteerHeading: For TAs
   teacherHeading: For teachers
@@ -26,7 +26,7 @@ volunteerSteps:
   - title: Your first day
     text: Arrive a little early, sign in at the front office, meet your teacher in person, and head into class together.
   - title: Make it your own
-    text: "Start with your consistent 1-hour weekly block to build a routine. From there, you're welcome to coordinate directly with your teacher, or other teachers at the school, to drop in for extra periods, new subjects, or whenever your schedule allows."
+    text: "Your one fixed hour a week is the minimum. From there, the schedule is yours: teachers welcome extra TA support whenever you're free, so arrange more sessions directly with your teacher, teach across different subjects, and take the initiative to mentor students in the areas you care about most."
 teacherSteps:
   - title: Opt in
     text: Let us know you'd like to welcome U of T student TAs into your classroom community.
@@ -35,5 +35,5 @@ teacherSteps:
   - title: Get matched
     text: We organize all requests into a master schedule and pair you with TAs whose availability fits your classes.
   - title: Connect and collaborate
-    text: "We'll introduce you to your TA over email before their first visit, so you can align on class topics, classroom routines, and how they can best help your students. Beyond their weekly anchor shift, feel free to invite them in whenever extra hands would help."
+    text: "We'll introduce you to your TA over email before their first visit, so you can align on class topics, classroom routines, and how they can best help your students. Their weekly hour is a minimum: TAs are encouraged to come in whenever they're free, so feel free to invite them in whenever extra help would make a difference."
 ---

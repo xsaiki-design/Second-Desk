@@ -1,13 +1,13 @@
 ---
 title: Second Desk at U of T
-description: Second Desk places U of T students as high school TAs, working alongside teachers, as part of the school's teaching community.
+description: Second Desk places U of T students as volunteer high school TAs, teaching and mentoring students and working with teachers and educators. Start with one hour a week, any time of year.
 heading: An extra helper in every classroom.
-intro: Second Desk places U of T students as high school TAs, working side by side with teachers. Together, you help students learn, and you become part of the school's teaching community.
+intro: "Second Desk places U of T students as volunteer TAs at {school}. Start with one fixed hour a week to get your foot in the door and build a connection with a host teacher. From there, the schedule is yours: helping and teaching students, mentoring them in the areas you care about, and working with teachers and educators to address the educational issues they see every day."
 cards:
-  - title: Work alongside a teacher
-    text: You're matched with a teacher and introduced before day one. From there, the two of you work out when you come in and how you can best help their students.
-  - title: Start with an hour a week
-    text: One regular hour, same time each week. That's your way in, not a cap. Add visits, classes or subjects whenever you and your teacher want to.
+  - title: Start with one hour a week
+    text: A minimum of one fixed hour (one class period), same time each week. It's your foot in the door and your connection with a host teacher, not a cap.
+  - title: Then the schedule is yours
+    text: Teachers welcome extra TA support whenever you're free. Arrange more sessions directly with your teacher, teach across different subjects, and mentor students in the areas you care about most.
   - title: Training and support
     text: Orientation and an intro session at the school get you ready.
 statsHeading: So far
@@ -16,7 +16,7 @@ statLabels:
   hours: hours in classrooms
   teachers: teachers supported
 sections:
-  openHeading: Join the teaching community, any time of year
-  openText: Applications are open year-round to any University of Toronto student. See how it works, from applying to your first class.
+  openHeading: Join at any point in the semester
+  openText: Applications are open to every University of Toronto student, all year. See how it works, from applying to your first class.
   openLink: How it works
 ---
