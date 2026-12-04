@@ -6,10 +6,10 @@ intro: Any University of Toronto student can join as a high school TA, at any ti
 sections:
   roleHeading: The TA role
   rulesHeading: Ground rules every TA follows
-  faqHeading: Questions
-  applyHeading: Ready to join?
-  applyText: Applications are open year-round. We'd love to have you.
-  signInNote: Only U of T students can apply. The form asks you to sign in with your UTORid before it opens.
+  faqHeading: Common questions
+  applyHeading: Ready to jump in?
+  applyText: Applications are open year-round.
+  signInNote: Open exclusively to U of T students. You'll be prompted to sign in with your UTORid before accessing the form.
   stepsLink: See every step, from applying to your first class
 groundRules:
   - Never be alone with a student.
@@ -21,19 +21,17 @@ groundRules:
   - Tell the teacher right away if a student says something worrying.
 faq:
   - question: Do I need teaching experience?
-    answer: Not at all. Orientation, the intro session and your teacher will help you find your feet. But if you do have experience, please let us know!
+    answer: "Not at all. Our orientation and in-person intro session at the school will walk you through everything you need to know, from classroom etiquette to how to work alongside teachers. That said, if you do have tutoring or teaching experience, definitely let us know on your application!"
   - question: What's the time commitment?
-    answer: "The minimum is 1 hour a week, at the same time each week (a morning or afternoon block covering at least one class period), plus travel to the school. Before your first visit, you'll also do orientation and an intro session at the school. Beyond that, it's up to you and your teacher: once you know each other, you can set up extra visits, or help in other classes, periods or subjects. Think of the weekly hour as your way in the door, not a cap."
-  - question: How do I decide when to come in?
-    answer: "Your regular hour is set when you're matched. Beyond that, talk with your teacher directly: let them know when you're free, and they'll tell you when an extra hand would help their students most."
+    answer: "Your anchor commitment is just 1 hour a week at a consistent time (a morning or afternoon block covering at least one class period), plus transit time to the school. Before your first day in class, you'll also complete our orientation and an intro session at {theSchool}. Beyond that, it's completely flexible: once you build a relationship with your teacher and get comfortable at the school, you can talk directly with teachers about dropping in for extra visits, other periods, or new subjects whenever your schedule allows. Think of the weekly hour as your way in the door, not a cap."
   - question: What's the police check?
-    answer: A Level 3 Vulnerable Sector Check, required by the TDSB. We walk you through it.
+    answer: "Every TA needs a Level 3 Vulnerable Sector Check, which the TDSB requires before working in a school. We'll walk you through the application step by step, so there's no guesswork."
   - question: Can I start mid-semester?
-    answer: Yes. Applications are open year-round.
+    answer: "Yes! Unlike programs that only recruit once a year, Second Desk welcomes new TAs year-round. Whenever you're ready to get involved, we'll get you onboarded and matched with a teacher."
   - question: What subjects can I help with?
-    answer: "Tell us which subjects you're comfortable with when you apply. Teachers can request TAs for any class, and we match you on availability and fit. The teacher leads the lesson, and as a TA you help teach the students who are stuck. Once you're placed, you and your teacher can also arrange for you to help in other classes and subjects."
+    answer: "When you apply, you'll let us know which subjects you feel comfortable supporting. Teachers across the school can request TAs for any class, and we'll match you based on your weekly availability and subject fit. Remember, the teacher leads the lesson. Your role is to circulate, encourage students, and help explain concepts when they get stuck. Once you're part of the school community, you're also welcome to arrange visits in other subjects and classrooms."
   - question: Does it count for anything?
-    answer: You can get an hours letter.
+    answer: "Yes. We're happy to provide a volunteer hours letter on request. More than that, it's a meaningful way to build real working relationships with educators, gain hands-on classroom experience, and be a positive presence for students in your local Toronto community."
 ---
 
 ## How it works with your teacher
