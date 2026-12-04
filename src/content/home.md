@@ -1,13 +1,13 @@
 ---
 title: Second Desk at U of T
-description: Second Desk places U of T students as volunteer high school TAs, teaching and mentoring students and working with teachers and educators. Start with one hour a week, any time of year.
+description: Second Desk places U of T students as volunteer high school TAs, teaching students and working with teachers and educators. Start with one hour a week, any time of year.
 heading: An extra helper in every classroom.
-intro: "Second Desk places U of T students as volunteer TAs at {school}. Start with one fixed hour a week to get your foot in the door and build a connection with a host teacher. From there, the schedule is yours: helping and teaching students, mentoring them in the areas you care about, and working with teachers and educators to address the educational issues they see every day."
+intro: "Second Desk places U of T students as volunteer TAs at {school}. Start with one fixed hour a week to get your foot in the door and build a connection with a host teacher. From there, the schedule is yours: helping and teaching students, getting involved in the areas you care about, and working with teachers and educators to address the educational issues they see every day."
 cards:
   - title: Start with one hour a week
     text: A minimum of one fixed hour (one class period), same time each week. It's your foot in the door and your connection with a host teacher, not a cap.
   - title: Then the schedule is yours
-    text: Teachers welcome extra TA support whenever you're free. Arrange more sessions directly with your teacher, teach across different subjects, and mentor students in the areas you care about most.
+    text: Teachers welcome extra TA support whenever you're free. Arrange more sessions directly with your teacher, teach across different subjects, and get involved in the areas you care about most.
   - title: Training and support
     text: Orientation and an intro session at the school get you ready.
 statsHeading: So far

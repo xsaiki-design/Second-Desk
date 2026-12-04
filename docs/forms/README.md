@@ -2,7 +2,7 @@
 
 Both forms are open ("Anyone can respond"), so nobody has to sign in. Make them with a **club Microsoft account**, not a personal one, so they stay with the club.
 
-The wording follows the [core pillar](../core-pillars.md): the weekly hour is a minimum, and the form invites TAs to come in more, teach across subjects and mentor students.
+The wording follows the [core pillar](../core-pillars.md): the weekly hour is a minimum, and the form invites TAs to come in more and teach across subjects.
 
 For each form: go to **forms.office.com → Draft with Copilot**, paste the prompt, then go through the checks and settings by hand, since Copilot can't change settings. Or use **Quick import** with the Word file in this folder.
 
@@ -19,7 +19,7 @@ Word file for Quick import: `volunteer-application-form.docx`
 ```
 Create a form titled "Become a high school TA: Second Desk at U of T" with this description:
 
-"Thanks for your interest in Second Desk! As a high school TA, you'll be teaching and mentoring students, working with teachers and educators, and becoming part of the teaching community at John Polanyi Collegiate Institute. You'll start with 1 hour a week at the same time each week. That hour is a minimum, not a cap: it's designed to get you in the door and part of the school's educational community, and from there the schedule is yours. This form takes about 5 minutes. No teaching experience needed.
+"Thanks for your interest in Second Desk! As a high school TA, you'll be teaching students, working with teachers and educators, and becoming part of the teaching community at John Polanyi Collegiate Institute. You'll start with 1 hour a week at the same time each week. That hour is a minimum, not a cap: it's designed to get you in the door and part of the school's educational community, and from there the schedule is yours. This form takes about 5 minutes. No teaching experience needed.
 
 Privacy: Second Desk at U of T collects this information to match TAs with teachers at our partner TDSB high school and to contact you about your placement. It is seen only by Second Desk's President and Placement Coordinator, and the relevant details (names and schedules) are shared with the matched teacher or TA and the school. We don't share it with anyone else or use it for anything else. We keep it while you're part of the program and delete it within one year after you leave. To see, correct or delete your information, email [PLACEMENTS EMAIL]."
 
@@ -71,7 +71,7 @@ Word file for Quick import: `teacher-request-form.docx`
 ```
 Create a form titled "Request a TA: Second Desk at U of T" with this description:
 
-"Thanks for welcoming a Second Desk TA into your classroom! Our TAs are U of T students who want to teach and mentor your students and work with you as part of your school's teaching community. You lead; they work alongside you. Every TA commits to a minimum of one fixed hour a week, and we encourage them to come in whenever they're free. Please send one response per class you'd like help in. Every TA completes a Level 3 Vulnerable Sector Check (required by the TDSB), orientation, and an intro session at the school before starting.
+"Thanks for welcoming a Second Desk TA into your classroom! Our TAs are U of T students who want to help teach your students and work with you as part of your school's teaching community. You lead; they work alongside you. Every TA commits to a minimum of one fixed hour a week, and we encourage them to come in whenever they're free. Please send one response per class you'd like help in. Every TA completes a Level 3 Vulnerable Sector Check (required by the TDSB), orientation, and an intro session at the school before starting.
 
 Privacy: Second Desk at U of T collects this information to match TAs with teachers at our partner TDSB high school and to contact you about your placement. It is seen only by Second Desk's President and Placement Coordinator, and the relevant details (names and schedules) are shared with the matched teacher or TA and the school. We don't share it with anyone else or use it for anything else. We keep it while you're part of the program and delete it within one year after you leave. To see, correct or delete your information, email [PLACEMENTS EMAIL]."
 
@@ -83,7 +83,7 @@ Add these questions in this exact order, with these exact choices. Use the quest
 4. Which day(s) does this class run? (Choice, multiple answers allowed, required): Monday / Tuesday / Wednesday / Thursday / Friday
 5. Period (Choice, required): 1 / 2 / 3 / 4 / Other
 6. How many TAs would be helpful in this class? (Choice, required): 1 / 2 / 3 / 4 or more
-7. What would you most like help with? (Choice, multiple answers allowed, required): Work periods / Helping individual students who are stuck / Mentoring particular students / Small groups / Labs / Review sessions / Other
+7. What would you most like help with? (Choice, multiple answers allowed, required): Work periods / Helping individual students who are stuck / Small groups / Labs / Review sessions / Other
 8. Subject background you'd prefer your TA to have (Text, optional)
 9. Anything your TA should know about this class? (Long answer, optional)
 10. Beyond their weekly hour, would you welcome your TA coming in at other times? (Choice, required): Yes, whenever they're free / Yes, if they check with me first / Not for now

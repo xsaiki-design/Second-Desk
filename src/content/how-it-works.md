@@ -2,7 +2,7 @@
 title: How it works
 description: How U of T students become high school TAs with Second Desk, and how teachers welcome a TA into their classroom.
 heading: How it works
-intro: "Second Desk connects U of T students with teachers and educators at {school}, not just to fill a slot, but to teach and mentor students as part of the school's teaching community. We welcome new TAs at any point in the semester, prepare you for the classroom, and pair you directly with a host teacher. You start with one fixed hour a week, and from there the schedule is yours."
+intro: "Second Desk connects U of T students with teachers and educators at {school}, not just to fill a slot, but to teach students as part of the school's teaching community. We welcome new TAs at any point in the semester, prepare you for the classroom, and pair you directly with a host teacher. You start with one fixed hour a week, and from there the schedule is yours."
 sections:
   volunteerHeading: For TAs
   teacherHeading: For teachers
@@ -26,7 +26,7 @@ volunteerSteps:
   - title: Your first day
     text: Arrive a little early, sign in at the front office, meet your teacher in person, and head into class together.
   - title: Make it your own
-    text: "Your one fixed hour a week is the minimum. From there, the schedule is yours: teachers welcome extra TA support whenever you're free, so arrange more sessions directly with your teacher, teach across different subjects, and take the initiative to mentor students in the areas you care about most."
+    text: "Your one fixed hour a week is the minimum. From there, the schedule is yours: teachers welcome extra TA support whenever you're free, so arrange more sessions directly with your teacher, teach across different subjects, and take the initiative to get involved in the areas you care about most."
 teacherSteps:
   - title: Opt in
     text: Let us know you'd like to welcome U of T student TAs into your classroom community.

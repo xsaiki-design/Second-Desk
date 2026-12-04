@@ -13,6 +13,6 @@ Teachers want more hands in the room, and university students want to help. But 
 
 ## Mission
 
-Get university students in the door of a high school and make them part of its teaching community: teaching and mentoring students, working with teachers and educators, and helping address the educational issues students face. Every TA starts with a minimum of one fixed hour a week to build a connection with a host teacher. From there, the schedule is theirs.
+Get university students in the door of a high school and make them part of its teaching community: teaching students, working with teachers and educators, and helping address the educational issues students face. Every TA starts with a minimum of one fixed hour a week to build a connection with a host teacher. From there, the schedule is theirs.
 
 Our TAs volunteer at {school}.
