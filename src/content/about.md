@@ -9,7 +9,7 @@ recognition: TAs can get an hours letter on request, and Second Desk roles count
 
 ## Why it exists
 
-Teachers want more hands in the room, and university students want to help. Second Desk brings them together, and we're committed to making it real help for everyone involved: more support for students in class, TAs that teachers can count on, and real backing for the volunteers who show up.
+Teachers want more hands in the room, and university students want to help. Second Desk brings them together, with a goal of making a real difference for everyone involved: students get more support in class, teachers get TAs they can count on, and our volunteers get the training and support they need.
 
 Each TA works directly with a host teacher, and together they decide when the TA comes in and how they can best help students. New TAs can join at any point in the semester and help out on their own terms: we encourage a consistent, weekly schedule, and invite TAs to come in as often as they can. No one does it alone: the club trains and supports every TA, and TAs help each other, sharing what works as part of the school's teaching community.
 
