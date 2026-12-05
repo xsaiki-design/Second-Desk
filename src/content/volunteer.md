@@ -15,7 +15,7 @@ sections:
   calendarText: "Late start days and assembly days change the timetable, so check the school calendar before you come in."
   calendarLink: School calendar
 groundRules:
-  - "Never be alone with a student. If it ever happens, the principal must be told."
+  - Never be alone with a student.
   - No personal contact or social media with students.
   - Follow the teacher's direction.
   - Keep student information confidential.
