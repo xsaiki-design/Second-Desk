@@ -58,7 +58,7 @@ From there, you and your teacher figure out together how you want to work. Every
 We don’t enforce a rigid minimum-hour requirement. While we encourage volunteers to build a consistent, weekly routine to build strong relationships with students and teachers, how you participate in the Second Desk and {theSchool} community is up to you. Whether you can join us multiple times a week or drop in whenever your university schedule allows, we want you in the classroom making an impact at a pace that works for you.
 
 - **Where:** {school}.
-- **Extra sessions:** teachers welcome extra classroom support, so set up extra sessions through us or directly with your teacher, teach across different subjects, and get involved in the areas you care about most.
+- **Extra sessions:** teachers welcome extra classroom support, so set up extra sessions beyond your usual schedule through us or directly with your teacher, teach across different subjects, and get involved in the areas you care about most.
 - **Applying:** a short form, your resume, and a quick, friendly chat with the club.
 - **Before you start:** a Level 3 Vulnerable Sector Check (required by the TDSB before you set foot in the school), orientation, and a shadowing session at the school.
 - **Cost:** {vscCost}
