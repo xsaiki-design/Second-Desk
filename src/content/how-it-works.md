@@ -4,7 +4,7 @@ description: How U of T students become high school TAs with Second Desk, and ho
 heading: How it works
 intro: "Second Desk connects passionate U of T students with teachers and educators at {school}, not just to fill a slot, but to teach students as part of the school's teaching community. We welcome new TAs at any point in the semester, prepare you for the classroom, and pair you directly with a host teacher. We encourage you to come in on a consistent, weekly basis, but the schedule is yours: help out whenever you can."
 sections:
-  volunteerHeading: For TAs
+  volunteerHeading: For U of T students
   teacherHeading: For teachers
   ctaHeading: Ready to get involved?
   ctaText: "Whether you're a U of T student who wants to make a difference in education or a teacher looking for extra classroom support, we'd love to have you."
