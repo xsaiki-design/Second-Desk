@@ -51,7 +51,7 @@ try {
   ok(!/Co-Curricular Record/.test(a.all), 'recognition line hidden while showRecognition is false');
   ok(!/class="stats"/.test(a.html.home), 'stats strip hidden while all stats are 0');
   ok(/<ol class="steps steps-nine"/.test(a.html['how-it-works']), 'volunteer steps are a real ordered list');
-  ok((a.html['how-it-works'].match(/<li class="step"/g) || []).length === 13, 'how it works shows 9 + 4 steps');
+  ok((a.html['how-it-works'].match(/<li class="step"/g) || []).length === 12, 'how it works shows 9 + 3 steps');
   ok(!/class="step-arrow"(?![^>]*aria-hidden="true")/.test(a.all), 'every step arrow is aria-hidden');
   ok((a.html.volunteer.match(/<details>/g) || []).length === (fs.readFileSync('src/content/volunteer.md', 'utf8').match(/- question:/g) || []).length, 'FAQ uses <details> (one per question)');
   const formLabel = /on (Microsoft|Google) Forms( \(link coming soon\))?<\/(a|span)>/;

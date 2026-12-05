@@ -11,7 +11,7 @@ sections:
   requestHeading: Request a TA
   signInNote: The request form is for teachers at the school. No sign-in needed; just use your TDSB email.
 clearance: "Every TA gets a Level 3 Vulnerable Sector Check (required by the TDSB), completes orientation, and attends a shadowing session. The check comes first: no TA sets foot in the school without one."
-# The four teacher steps are edited in how-it-works.md (shared by both pages).
+# The three teacher steps are edited in how-it-works.md (shared by both pages).
 ---
 
 Your TA is there to support you and your students, in whatever way works for you. We'll introduce you by email first, so you can share expectations and what the class is working on, and they'll meet you in person 10 minutes before their first class. There are no meetings to set up: from there, you can use and talk with your TA however suits your classroom.

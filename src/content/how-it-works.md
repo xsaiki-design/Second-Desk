@@ -28,8 +28,6 @@ volunteerSteps:
   - title: Make it your own
     text: "We encourage a consistent, weekly schedule so your teacher and students know when to expect you, but how often you come and how you want to be part of the community is yours. Come in as often as you can, teach across different subjects, and get involved in the areas you care about most."
 teacherSteps:
-  - title: Opt in
-    text: "The principal connects us with teachers who'd like a TA. If you're interested, let the principal know."
   - title: Share what you need
     text: Tell us which classes and periods you'd like support in, and how many TAs would be helpful.
   - title: Get matched

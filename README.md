@@ -47,7 +47,7 @@ All page text lives in Markdown files in `src/content/`, one per page. You never
 | File | Page |
 | --- | --- |
 | `home.md` | Home: tagline, intro, the three cards, stats labels |
-| `how-it-works.md` | How it works: the 9 volunteer steps and the 4 teacher steps (the teacher steps also show on For teachers) |
+| `how-it-works.md` | How it works: the 9 volunteer steps and the 3 teacher steps (the teacher steps also show on For teachers) |
 | `volunteer.md` | Volunteer: intro, the commitment, ground rules, FAQ |
 | `role.md` | The "Volunteers do / don't" table, shown on Volunteer and For teachers |
 | `teachers.md` | For teachers: intro, headings, the clearance line |

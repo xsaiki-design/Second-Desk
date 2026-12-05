@@ -649,17 +649,20 @@ html {
   }
 }
 
-/* Desktop: three columns for the nine volunteer steps, four for the teacher steps */
+/* Desktop: three columns for the nine volunteer steps and the three teacher steps */
 @media (min-width: 960px) {
-  .steps-nine {
+  .steps-nine,
+  .steps-three {
     grid-template-columns: repeat(3, 1fr);
   }
 
-  .steps-nine .step:nth-child(2n) .step-arrow {
+  .steps-nine .step:nth-child(2n) .step-arrow,
+  .steps-three .step:nth-child(2n) .step-arrow {
     display: block;
   }
 
-  .steps-nine .step:nth-child(3n) .step-arrow {
+  .steps-nine .step:nth-child(3n) .step-arrow,
+  .steps-three .step:nth-child(3n) .step-arrow {
     display: none;
   }
 }

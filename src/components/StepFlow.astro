@@ -5,7 +5,7 @@ interface Props {
   steps: { title: string; text: string }[];
   /** id of the heading that names this list */
   labelledby: string;
-  variant?: 'nine' | 'four';
+  variant?: 'nine' | 'three';
 }
 const { steps, labelledby, variant = 'nine' } = Astro.props;
 ---
