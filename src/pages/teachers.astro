@@ -49,6 +49,11 @@ const s = data.sections ?? {};
     <div class="wrap narrow">
       <h2 id="clearance-heading">{s.clearanceHeading ?? 'Before a TA starts'}</h2>
       {data.clearance && <p>{fill(data.clearance)}</p>}
+      {data.clearanceSteps && (
+        <ul class="checklist">
+          {data.clearanceSteps.map((step) => <li>{fill(step)}</li>)}
+        </ul>
+      )}
     </div>
   </section>
 

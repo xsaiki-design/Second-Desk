@@ -10,7 +10,15 @@ sections:
   clearanceHeading: Before a TA starts
   requestHeading: Request a TA
   signInNote: The request form is for teachers at the school. No sign-in needed; just use your TDSB email.
-clearance: "Every TA gets a Level 3 Vulnerable Sector Check (required by the TDSB), completes orientation, and attends a shadowing session. The check comes first: no TA sets foot in the school without one."
+clearance: "Every TA goes through the same preparation before they step into your classroom:"
+clearanceSteps:
+  - An application, with their resume
+  - An interview with the club
+  - "A Level 3 Vulnerable Sector Check (required by the TDSB). No TA sets foot in the school without one."
+  - Orientation
+  - Training materials
+  - A shadowing session at the school
+  - A practice session
 # The three teacher steps are edited in how-it-works.md (shared by both pages).
 ---
 

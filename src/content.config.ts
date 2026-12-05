@@ -27,6 +27,7 @@ const pages = defineCollection({
     groundRules: z.array(z.string()).optional(),
     faq: z.array(z.object({ question: z.string(), answer: z.string() })).optional(),
     clearance: z.string().optional(),
+    clearanceSteps: z.array(z.string()).optional(),
     recognition: z.string().optional(),
     safety: z.string().optional(),
     closing: z.string().optional(),
