@@ -64,6 +64,7 @@ TAs make teachers' lives easier, never busier.
 ## How it runs
 
 - **The principal is our contact.** The principal is the club's point of contact at the school, and handles teacher outreach: some teachers shouldn't have TAs in their classrooms, so the principal reaches out to the teachers who will work well with them. Teacher sign-up messages go through the principal, never straight to staff.
+- **How TAs get their check.** TAs apply online, directly with Toronto Police Service (https://www.tps.ca/services/police-record-checks/), using the TDSB's applicant code. The club sends each accepted TA the code and the TDSB's instructions; the code itself is kept internal (see the exec onboarding guide in Drive) and never published. TAs who can't apply online get a paper form through the TDSB. Applications are never sent to the TDSB's Police Reference Check office.
 - **Vulnerable Sector Check first.** Every TA needs a Level 3 Vulnerable Sector Check before they set foot in the school, including for a visit or shadowing session. Anyone in the building needs one.
 - **Never alone with students.** TAs can never be alone with students. Make this clear to both TAs and teachers. If it ever happens, the principal must be told.
 - **The school calendar, up front.** Share the school calendar with TAs from the start: late start days and assembly days change the timetable.

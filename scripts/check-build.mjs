@@ -59,6 +59,7 @@ try {
   ok(!/href="\[|href="mailto:\[/.test(a.all), 'no broken links to [PLACEHOLDERS]');
   ok(/U of T email/.test(a.html.volunteer), 'volunteer page says to apply with a U of T email');
   ok(!/John Polanyi|JPCI/.test(a.all), 'no school name or JPCI anywhere while showSchoolName is false');
+  ok(!/\d{6}TPS[A-Z0-9]+/.test(a.all), 'no TDSB police check code on the site (it is shared with TAs privately)');
   ok(/TDSB email/.test(a.html.teachers), 'teachers page says to request with a TDSB email');
   ok(fs.existsSync('dist/404.html') && /Page not found/.test(fs.readFileSync('dist/404.html', 'utf8')), '404 page built');
   ok((fs.readFileSync('dist/sitemap.xml', 'utf8').match(/<loc>/g) || []).length === 6, 'sitemap lists the six pages');

@@ -14,7 +14,7 @@ volunteerSteps:
   - title: Apply
     text: "Fill out a quick form and send your resume, then have a short, friendly chat with us. We want to hear what excites you about teaching and working with students, and about any teaching experience you have."
   - title: Get a Level 3 Vulnerable Sector Check
-    text: "Required by the TDSB before you set foot in the school, even for a visit. We'll walk you through every step."
+    text: "Required by the TDSB before you set foot in the school, even for a visit. You apply online with Toronto Police Service, using the TDSB code and step-by-step instructions we'll send you."
   - title: Complete orientation
     text: "Get comfortable with how the classroom works: what your role is (and isn't), how to support students, and how to collaborate effectively with teachers. You'll also get our training materials: documents and videos about the school's layout, rules and expectations."
   - title: Get matched with a teacher

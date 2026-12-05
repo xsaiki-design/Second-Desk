@@ -31,7 +31,7 @@ faq:
   - question: What's the time commitment?
     answer: "We don’t enforce a rigid minimum-hour requirement. While we encourage volunteers to build a consistent, weekly routine to build strong relationships with students and teachers, how you participate in the Second Desk and {theSchool} community is up to you. Whether you can join us multiple times a week or drop in whenever your university schedule allows, we want you in the classroom making an impact at a pace that works for you. Before your first day in class, you'll also complete our orientation and a shadowing session at {theSchool}. Check the school calendar too: late start days and assembly days change the timetable."
   - question: What's the police check?
-    answer: "Every TA needs a Level 3 Vulnerable Sector Check, which the TDSB requires before you set foot in the school, even for a visit or shadowing session. We'll walk you through the application step by step, so there's no guesswork."
+    answer: "Every TA needs a Level 3 Vulnerable Sector Check, which the TDSB requires before you set foot in the school, even for a visit or shadowing session. You apply online, directly with Toronto Police Service. Once you're accepted, we'll send you the TDSB's applicant code and step-by-step instructions, so there's no guesswork. If you can't apply online for any reason, let us know and we'll help you get a paper form."
   - question: Can I start mid-semester?
     answer: "Yes! Second Desk is open to all U of T students at any point in the semester. Whenever you're ready to get involved, we'll get you onboarded and matched with a host teacher, and the club and your fellow TAs will be there to support you."
   - question: What subjects can I help with?
@@ -60,7 +60,7 @@ We don’t enforce a rigid minimum-hour requirement. While we encourage voluntee
 - **Where:** {school}.
 - **Extra sessions:** teachers welcome extra classroom support, so set up extra sessions beyond your usual schedule through us or directly with your teacher, teach across different subjects, and get involved in the areas you care about most.
 - **Applying:** a short form, your resume, and a quick, friendly chat with the club.
-- **Before you start:** a Level 3 Vulnerable Sector Check (required by the TDSB before you set foot in the school), orientation, our training materials (documents and videos about the school's layout, rules and expectations), and a shadowing session at the school. Your first day is a practice session, with a club officer there to support you.
+- **Before you start:** a Level 3 Vulnerable Sector Check (required by the TDSB before you set foot in the school; you apply online with [Toronto Police Service](https://www.tps.ca/services/police-record-checks/), using the TDSB code we'll send you), orientation, our training materials (documents and videos about the school's layout, rules and expectations), and a shadowing session at the school. Your first day is a practice session, with a club officer there to support you.
 - **Cost:** {vscCost}
 
 What it's really about is being in the classroom: teaching students, working with teachers and educators, and making a difference in education on your own terms.
