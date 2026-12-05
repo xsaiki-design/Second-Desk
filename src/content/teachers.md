@@ -14,7 +14,7 @@ clearance: "Every TA gets a Level 3 Vulnerable Sector Check (required by the TDS
 # The three teacher steps are edited in how-it-works.md (shared by both pages).
 ---
 
-Your TA is there to support you and your students, in whatever way works for you. We'll introduce you by email first, so you can share expectations and what the class is working on, and they'll meet you in person 10 minutes before their first class. There are no meetings to set up: from there, you can use and talk with your TA however suits your classroom.
+Your TA is there to support you and your students, in whatever way works for you. We'll introduce you by email first, so you can share expectations and what the class is working on. You can also say hello in person when your TA visits for their shadowing session, and they'll meet you 10 minutes before their first class. There are no meetings to set up: from there, you can use and talk with your TA however suits your classroom.
 
 We encourage every TA to come in on a consistent, weekly basis, and as often as they can. If you'd like them in another class, period or subject, just let them know whenever it's convenient. If a TA can't make it, they'll email you ahead of time.
 
