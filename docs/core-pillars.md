@@ -24,6 +24,23 @@ We need TAs who genuinely care about helping students. Passion and drive are the
 - **How we find them.** Applicants send a resume with the application, and the club has a short, friendly chat (about 15 minutes, online) with each one to hear what excites them about teaching and working with students.
 - **Say it positively.** Describe the people we're looking for and celebrate that energy. Don't write about who we don't want (for example, people who are only after a line on their resume).
 
+### Requirements phrasing (use this wording)
+
+Use one of these, word for word, wherever we describe what it takes to be a TA. On the website, the school's name follows the `showSchoolName` setting, so it reads "the school" until the principal approves naming it.
+
+**Version 1: Clean Bullets (best for skimmability).** Used on the website.
+
+**What We’re Looking For in a Volunteer TA:**
+
+- **Passion for Education:** A genuine drive to make a difference in students' learning, confidence, and academic growth.
+- **Love for Teaching & Support:** Patience and enthusiasm for working alongside teachers to mentor and support high school students in the classroom.
+- **Excitement for Community:** Eagerness to be an engaged, positive presence in the John Polanyi Collegiate Institute classroom environment and the Second Desk team.
+- **Educational Experience (Preferred):** Prior tutoring, camp counseling, coaching, or classroom experience is a strong plus—though passion and reliability matter most.
+
+**Version 2: Single Short Paragraph (to keep the form compact).** Used in the TA application form.
+
+> Requirements: While prior tutoring or teaching experience is preferred, our core requirement is mindset. We’re looking for TAs who are genuinely passionate about making a difference in education, love teaching and supporting students, and are excited to immerse themselves in the John Polanyi community and classroom environment.
+
 ## Third pillar: as little extra work for teachers as possible
 
 TAs make teachers' lives easier, never busier.
@@ -52,7 +69,7 @@ TAs make teachers' lives easier, never busier.
 2. Does it say the schedule, and how a TA takes part in the community, is theirs?
 3. Does it invite initiative, such as other subjects, other classrooms, or reaching out?
 4. Does it say UofT students can join at any point in the semester?
-5. Does it describe the TAs we're looking for as passionate, driven and committed to making a difference in education, in positive terms only?
+5. Does it describe the TAs we're looking for as passionate, driven and committed to making a difference in education, in positive terms only, using the requirements phrasing?
 6. Does it mention the strong preference for teaching experience without putting off passionate people who are newer to it?
 7. Does it keep teachers' work to the email introduction, with no calls or meetings?
 8. Does it say the Vulnerable Sector Check comes before setting foot in the school, and that TAs are never alone with students?

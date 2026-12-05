@@ -25,7 +25,7 @@ groundRules:
   - Tell the teacher right away if a student says something worrying.
 faq:
   - question: What are you looking for in a TA?
-    answer: "Passion above all. We're looking for TAs who are excited about the role, excited to work with students and teachers, and eager to grow and teach. If you light up when you help someone finally get it, you'll fit right in. To apply, you'll fill out a short form and send your resume, then we'll have a quick, friendly chat to hear what excites you about teaching."
+    answer: "While prior tutoring or teaching experience is preferred, our core requirement is mindset. We’re looking for TAs who are genuinely passionate about making a difference in education, love teaching and supporting students, and are excited to immerse themselves in the {theSchool} community and classroom environment. To apply, you'll fill out a short form and send your resume, then we'll have a quick, friendly chat to hear what excites you about teaching."
   - question: Do I need teaching experience?
     answer: "It's a big plus, and we give strong preference to applicants with tutoring, teaching, coaching or other experience working with young people, so tell us about all of it on your application! If you're newer to teaching but passionate about helping students and our mission, we still want to hear from you. Our orientation and shadowing session at the school will walk you through everything, from classroom etiquette to how to work alongside teachers."
   - question: What's the time commitment?
@@ -46,12 +46,18 @@ Once you're matched, we'll introduce you and your teacher by email, so you can t
 
 From there, you and your teacher figure out together how you want to work. Every teacher does it a little differently, so be flexible, follow their lead, and keep an eye out for students who could use more help. If you can't make it one day, email your teacher ahead of time.
 
+## What we’re looking for in a volunteer TA
+
+- **Passion for Education:** A genuine drive to make a difference in students' learning, confidence, and academic growth.
+- **Love for Teaching & Support:** Patience and enthusiasm for working alongside teachers to mentor and support high school students in the classroom.
+- **Excitement for Community:** Eagerness to be an engaged, positive presence in the classroom environment at {theSchool} and the Second Desk team.
+- **Educational Experience (Preferred):** Prior tutoring, camp counseling, coaching, or classroom experience is a strong plus—though passion and reliability matter most.
+
 ## Your schedule
 
 - **Where:** {school}.
 - **How often:** there's no set minimum. We encourage a consistent, weekly schedule so your teacher and students know when to expect you, and we'd love you to come in as often as you can.
 - **The schedule is yours:** how much you do and how you want to be part of the Second Desk and school community is up to you. Help out whenever you can, teach across different subjects, and get involved in the areas you care about most.
-- **Who we're looking for:** passionate, driven U of T students who are committed to making a difference in education and excited to work with students and teachers. Teaching experience is a big plus.
 - **Applying:** a short form, your resume, and a quick, friendly chat with the club.
 - **Before you start:** a Level 3 Vulnerable Sector Check (required by the TDSB before you set foot in the school), orientation, and a shadowing session at the school.
 - **Cost:** {vscCost}
