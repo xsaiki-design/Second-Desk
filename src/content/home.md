@@ -1,15 +1,15 @@
 ---
 title: Second Desk at U of T
-description: Second Desk places U of T students as volunteer high school TAs, teaching students and working with teachers and educators. Start with one hour a week, any time of year.
+description: Second Desk places passionate U of T students as volunteer high school TAs, teaching students and working with teachers and educators. Join any time of year and help out on your own schedule.
 heading: An extra helper in every classroom.
-intro: "Second Desk places U of T students as volunteer TAs at {school}. Start with one fixed hour a week to get your foot in the door and build a connection with a host teacher. From there, the schedule is yours: helping and teaching students, getting involved in the areas you care about, and working with teachers and educators to address the educational issues they see every day."
+intro: "Second Desk places passionate U of T students as volunteer TAs at {school}, committed to making a difference in education and supporting students and teachers. We encourage you to come in on a consistent, weekly basis, but the schedule is yours: help out whenever you can, get involved in the areas you care about, and be part of the school's teaching community."
 cards:
-  - title: Start with one hour a week
-    text: A minimum of one fixed hour (one class period), same time each week. It's your foot in the door and your connection with a host teacher, not a cap.
-  - title: Then the schedule is yours
-    text: Teachers welcome extra TA support whenever you're free. Work out extra visits with your teacher, in whatever way suits them, teach across different subjects, and get involved in the areas you care about most.
+  - title: Your schedule, your way
+    text: "There's no set minimum. We encourage a consistent, weekly schedule, but whether it's once a month or every day, what matters is that you're in the classroom."
+  - title: Part of the community
+    text: "Work alongside a host teacher, teach across different subjects, and get involved in the areas you care about most, as part of Second Desk and the school's teaching community."
   - title: Training and support
-    text: Orientation and a shadowing day at the school get you ready.
+    text: Orientation and a shadowing session at the school get you ready, and the club and your fellow TAs have your back.
 statsHeading: So far
 statLabels:
   volunteersPlaced: TAs placed

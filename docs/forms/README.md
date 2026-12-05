@@ -2,7 +2,9 @@
 
 Both forms are open ("Anyone can respond"), so nobody has to sign in. Make them with a **club Microsoft account**, not a personal one, so they stay with the club.
 
-The wording follows the [core pillar](../core-pillars.md): the weekly hour is a minimum, and the form invites TAs to come in more and teach across subjects.
+The wording follows the [core pillars](../core-pillars.md): no set minimum, a consistent weekly schedule encouraged, passionate TAs, and as little extra work for teachers as possible.
+
+**Teacher outreach goes through the principal.** Don't send the teacher form to staff directly: the principal decides which teachers would work well with a TA, reaches out to them, and shares the form.
 
 For each form: go to **forms.office.com → Draft with Copilot**, paste the prompt, then go through the checks and settings by hand, since Copilot can't change settings. Or use **Quick import** with the Word file in this folder.
 
@@ -19,7 +21,7 @@ Word file for Quick import: `volunteer-application-form.docx`
 ```
 Create a form titled "Become a high school TA: Second Desk at U of T" with this description:
 
-"Thanks for your interest in Second Desk! As a high school TA, you'll be teaching students, working with teachers and educators, and becoming part of the teaching community at John Polanyi Collegiate Institute. You'll start with 1 hour a week at the same time each week. That hour is a minimum, not a cap: it's designed to get you in the door and part of the school's educational community, and from there the schedule is yours. We're looking for passionate, driven TAs who are excited to work with students and teachers. Teaching or tutoring experience is a big plus, but if you're passionate about helping students learn, we'd love to hear from you. This form takes about 5 minutes; have your resume ready.
+"Thanks for your interest in Second Desk! As a high school TA, you'll be teaching students, working with teachers and educators, and becoming part of the teaching community at John Polanyi Collegiate Institute. There's no set minimum: we encourage you to come in on a consistent, weekly basis, but the schedule, and how you want to be part of the Second Desk and school community, is yours. Help out whenever you can. We're looking for passionate, driven TAs who are excited to work with students and teachers. Teaching or tutoring experience is a big plus, but if you're passionate about helping students learn, we'd love to hear from you. This form takes about 5 minutes; have your resume ready.
 
 Privacy: Second Desk at U of T collects this information to match TAs with teachers at our partner TDSB high school and to contact you about your placement. It is seen only by Second Desk's President and Placement Coordinator, and the relevant details (names and schedules) are shared with the matched teacher or TA and the school. We don't share it with anyone else or use it for anything else. We keep it while you're part of the program and delete it within one year after you leave. To see, correct or delete your information, email [PLACEMENTS EMAIL]."
 
@@ -31,16 +33,16 @@ Add these questions in this exact order, with these exact choices. Use the quest
 4. Phone number (Text, optional). Subtitle: "Only used to reach you about your placement."
 5. Program and year of study (Text, required). Subtitle: "For example: Life Sciences, 2nd year"
 6. Are you a member of Second Desk? (Choice, required): Yes / Not yet, but I'll join
-7. When could you come in for your weekly hour? (Likert, required). Statements (rows): Monday / Tuesday / Wednesday / Thursday / Friday. Options (columns): Not available / Morning / Afternoon / Either. Subtitle: "Mark every day that could work. We'll choose one of them for your weekly hour, so the more days you mark, the easier it is to match you."
-8. How involved would you like to be? (Choice, required): I want to be a regular, so I'll come in as often as my schedule allows / I'd like to add extra visits when I can / I'll start with my weekly hour and build from there. Subtitle: "Your weekly hour is where you start, not where you stop. It's designed to get you in the door and part of the educational community at John Polanyi. Our best TAs get to know their teachers, offer to come in for extra visits, and come in on their own terms. The more you're around, the more students know they can count on you."
+7. When could you come in? (Likert, required). Statements (rows): Monday / Tuesday / Wednesday / Thursday / Friday. Options (columns): Not available / Morning / Afternoon / Either. Subtitle: "Mark every time that could work. We encourage a consistent, weekly schedule, and the more times you mark, the easier it is to match you. Tip: if you'd like to stay with one class and one teacher, choose mornings, since afternoon classes rotate."
+8. How involved would you like to be? (Choice, required): I'd like to come in every week, as often as my schedule allows / I'd like a consistent weekly time, plus extra visits when I can / I'll come in whenever I can, even if it's not every week. Subtitle: "There's no wrong answer and no set minimum: what matters most is that you're in the classroom. We encourage a consistent, weekly schedule so your teacher and students know when to expect you, and the more you're around, the more students know they can count on you."
 9. Which subjects are you comfortable helping with? (Choice, multiple answers allowed, required): Math / Sciences (biology, chemistry, physics) / English / French / Social sciences (history, geography, civics) / Computer science / Arts / Other
 10. Tell us about your tutoring, teaching, coaching or other experience working with young people. (Long answer, required). Subtitle: "Paid or volunteer, formal or informal: it all counts, and we give strong preference to teaching experience. If you're newer to this, tell us what draws you to it."
 11. Link to your resume (Text, required). Subtitle: "Save your resume as a PDF in OneDrive or Google Drive, set sharing to 'Anyone with the link can view', and paste the link here."
 12. Why would you like to be a high school TA? (Long answer, required). Subtitle: "Tell us what excites you about working with students and teachers. This matters more to us than anything else on the form."
 13. What's something in education you'd want to change for the better, or something you've seen work really well? (Long answer, required). Subtitle: "Pick whichever speaks to you: a problem you'd want to help solve, something that inspired you, or something you've seen work. It could be from a classroom, your own high school, or the system as a whole. Tell us why it matters to you and what you'd do or build on. There's no right answer, and a few sentences is plenty."
 14. Do you already have a Level 3 Vulnerable Sector Check? (Choice, required): Yes, and it's on file with the TDSB / Yes, but it isn't on file with the TDSB / No, not yet / Not sure. Subtitle: "It's required by the TDSB. If you don't have one, we'll walk you through it."
-15. Before you start, you'll complete a Level 3 Vulnerable Sector Check, orientation, and a shadowing day at the school, and sign the code of conduct at orientation. As a TA, you follow the teacher's lead, are never alone with a student, have no personal contact or social media with students, keep student information confidential, and tell the teacher right away if a student says something worrying. Do you agree? (Choice, required): I agree
-16. Can you commit to your weekly hour at the same time each week? (Choice, required): Yes. Subtitle: "If your schedule changes, just let us know and we'll work it out."
+15. Before you set foot in the school, you'll need a Level 3 Vulnerable Sector Check. You'll also complete orientation and a shadowing session at the school, and sign the code of conduct at orientation. As a TA, you follow the teacher's lead, are never alone with a student, have no personal contact or social media with students, keep student information confidential, and tell the teacher right away if a student says something worrying. Do you agree? (Choice, required): I agree
+16. If you can't make it on a day you planned to come in, will you email your teacher ahead of time? (Choice, required): Yes. Subtitle: "Your teacher's email comes with your introduction."
 17. Anything else you'd like us to know? (Long answer, optional)
 ```
 
@@ -79,7 +81,7 @@ Word file for Quick import: `teacher-request-form.docx`
 ```
 Create a form titled "Request a TA: Second Desk at U of T" with this description:
 
-"Thanks for welcoming a Second Desk TA into your classroom! Our TAs are U of T students who want to help teach your students and work with you as part of your school's teaching community. You lead; they work alongside you. Every TA commits to a minimum of one fixed hour a week, and we encourage them to come in whenever they're free. There's nothing extra for you to set up: we'll introduce your TA to you in person, 10 minutes before their first class, and you can work with them in whatever way suits you. Please send one response per class you'd like help in. Every TA completes a Level 3 Vulnerable Sector Check (required by the TDSB), orientation, and a shadowing day at the school before starting.
+"Thanks for welcoming a Second Desk TA into your classroom! Our TAs are U of T students who want to help teach your students and work with you as part of your school's teaching community. You lead; they work alongside you. We encourage every TA to come in on a consistent, weekly basis, and as often as they can. We'll introduce you to your TA by email, so you can share expectations and what the class is working on, and they'll meet you in person 10 minutes before their first class. After that, work with them in whatever way suits you. Please send one response per class you'd like help in. Every TA completes a Level 3 Vulnerable Sector Check (required by the TDSB), orientation, and a shadowing session at the school before starting. No TA sets foot in the school without a Vulnerable Sector Check. TAs are never alone with students; if that ever happens, please let the principal know.
 
 Privacy: Second Desk at U of T collects this information to match TAs with teachers at our partner TDSB high school and to contact you about your placement. It is seen only by Second Desk's President and Placement Coordinator, and the relevant details (names and schedules) are shared with the matched teacher or TA and the school. We don't share it with anyone else or use it for anything else. We keep it while you're part of the program and delete it within one year after you leave. To see, correct or delete your information, email [PLACEMENTS EMAIL]."
 
@@ -94,7 +96,7 @@ Add these questions in this exact order, with these exact choices. Use the quest
 7. What would you most like help with? (Choice, multiple answers allowed, required): Work periods / Helping individual students who are stuck / Small groups / Labs / Review sessions / Other
 8. Subject background you'd prefer your TA to have (Text, optional)
 9. Anything your TA should know about this class? (Long answer, optional)
-10. Beyond their weekly hour, would you welcome your TA coming in at other times? (Choice, required): Yes, whenever they're free / Yes, if they check with me first / Not for now
+10. Would you welcome your TA coming in at other times too? (Choice, required): Yes, whenever they're free / Yes, if they check with me first / Not for now
 11. Best way to let you know if your TA is running late or away (Text, optional)
 ```
 
@@ -107,7 +109,7 @@ Add these questions in this exact order, with these exact choices. Use the quest
 - One response per person: **off** (teachers send one per class)
 - Get email notification of each response: **on**
 - Customize thank you message:
-  > Thank you! We've received your request. Once we've matched a TA to your class, we'll let you know and introduce you in person, 10 minutes before their first class. Questions? Email [PLACEMENTS EMAIL].
+  > Thank you! We've received your request. Once we've matched a TA to your class, we'll introduce you by email, and they'll meet you in person 10 minutes before their first class. Questions? Email [PLACEMENTS EMAIL].
 
 ---
 

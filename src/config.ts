@@ -29,6 +29,12 @@ export const config = {
   /** Full Instagram profile link, e.g. https://www.instagram.com/yourhandle/ */
   instagramUrl: '[INSTAGRAM URL]',
 
+  /**
+   * The school's calendar (late start days, assembly days and so on), so TAs
+   * can plan around them. Shown on the Become a TA page.
+   */
+  schoolCalendarUrl: '[SCHOOL CALENDAR URL]',
+
   /** Exec team: names and roles only. Add one line per person. */
   exec: [
     { name: '[NAMES AND ROLES]', role: '' },

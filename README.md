@@ -2,7 +2,7 @@
 
 ## Core pillar
 
-> **Join Our UofT Volunteer TA Program at John Polanyi!** Open to all UofT students at any point in the semester. Start with a minimum of just one fixed hour a week (one class period) to get your foot in the door and build a connection with a host teacher. From there, the schedule is yours: teachers at John Polanyi welcome extra TA support whenever you're free. Work out extra classroom visits with your teacher, in whatever way suits them, teach across different subjects, and take the initiative to get involved in the areas you care about most.
+> **Join Our UofT Volunteer TA Program at John Polanyi!** Open to all passionate UofT students at any point in the semester, committed to making a difference in education and supporting students and teachers. We encourage volunteers to come in on a consistent, weekly basis, but the schedule, and how you want to be part of the Second Desk community and the community at John Polanyi, is yours. Help out whenever you can, as much as you're comfortable with, teach across different subjects, and get involved in the areas you care about most.
 
 All messaging about the club, including this site, the forms, posters, slides and emails, should start from this idea. Read [docs/core-pillars.md](docs/core-pillars.md) before writing or changing anything. It explains what the pillar means in practice and gives a checklist.
 
@@ -81,6 +81,7 @@ Everything else is in **`src/config.ts`**. Change a value there and every page t
 | `email` | The footer on every page and the Contact page |
 | `instagramUrl` | The footer on every page and the Contact page |
 | `exec` | The exec team on About: one `{ name: '…', role: '…' }` per person |
+| `schoolCalendarUrl` | Link to the school calendar (late start and assembly days), shown on Become a TA |
 | `stats` | Volunteers placed, hours and teachers on Home. The strip stays hidden while all three are 0 |
 | `vscCost` | The "Cost" line on Volunteer |
 | `showSchoolName` | `false` says "a TDSB high school in Toronto". Set to `true` only after the principal approves naming the school |
@@ -94,7 +95,7 @@ Everything else is in **`src/config.ts`**. Change a value there and every page t
 
 Both forms are open Microsoft Forms ("Anyone can respond"), so nobody has to sign in. Make them with a club Microsoft account, not a personal one, so they stay with the club.
 
-**Ready-made forms:** `docs/forms/README.md` has the Copilot-ready text for both forms, plus every question, setting and thank-you message. The questions follow the core pillar: the weekly hour is a minimum, and the form invites TAs to come in more.
+**Ready-made forms:** `docs/forms/README.md` has the Copilot-ready text for both forms, plus every question, setting and thank-you message. The questions follow the core pillars: no set minimum, a consistent weekly schedule encouraged, and passionate TAs.
 
 1. Create each form (paste the text into **Draft with Copilot**, or use **Quick import**), then check the questions against `docs/forms/README.md`.
 2. Open **⋯ → Settings → Who can fill out this form** and choose **Anyone can respond**.
@@ -142,6 +143,7 @@ These still need real values before launch. Everything in `[SQUARE BRACKETS]` sh
 | `[PLACEMENTS EMAIL]` | `src/config.ts` → `email` | The club's placements email address |
 | `[INSTAGRAM URL]` | `src/config.ts` → `instagramUrl` | Full link to the club's Instagram profile |
 | `[NAMES AND ROLES]` | `src/config.ts` → `exec` | Exec names and roles (no photos) |
+| `[SCHOOL CALENDAR URL]` | `src/config.ts` → `schoolCalendarUrl` | Link to the school calendar, so TAs can plan around late start and assembly days |
 | `[CONFIRM: any fee for the Vulnerable Sector Check]` | `src/config.ts` → `vscCost` | Whether the VSC costs volunteers anything |
 | School name | `src/config.ts` → `showSchoolName` | The principal's OK to name John Polanyi Collegiate Institute, then set to `true` |
 | Co-Curricular Record | `src/config.ts` → `showRecognition` | Confirmation that CCR recognition is approved, then set to `true` |

@@ -2,8 +2,10 @@
 import Base from '../layouts/Base.astro';
 import RoleTable from '../components/RoleTable.astro';
 import FormButton from '../components/FormButton.astro';
+import ContactLink from '../components/ContactLink.astro';
 import { page } from '../lib/content';
-import { url, fill } from '../lib/site';
+import { url, fill, isPlaceholder } from '../lib/site';
+import { config } from '../config';
 
 const { data, html } = await page('volunteer');
 const s = data.sections ?? {};
@@ -23,6 +25,16 @@ const s = data.sections ?? {};
 
   <section class="section">
     <div class="wrap narrow prose" set:html={html} />
+    {s.calendarHeading && (
+      <div class="wrap narrow prose">
+        <h2 id="calendar-heading">{s.calendarHeading}</h2>
+        <p>
+          {fill(s.calendarText ?? '')}{' '}
+          <ContactLink kind="calendar" text={s.calendarLink} />
+          {isPlaceholder(config.schoolCalendarUrl) && ' (link coming soon)'}
+        </p>
+      </div>
+    )}
   </section>
 
   <section class="section section-sand" aria-labelledby="role-heading">
