@@ -2,7 +2,7 @@
 title: Second Desk at U of T
 description: Second Desk places passionate U of T students as volunteer high school TAs, teaching students and working with teachers and educators. Join any time of year and help out on your own schedule.
 heading: An extra helper in every classroom.
-intro: "Second Desk places passionate U of T students as volunteer TAs at {school}, committed to making a difference in education and supporting students and teachers. We encourage you to come in on a consistent, weekly basis, but the schedule is yours: help out whenever you can, get involved in the areas you care about, and be part of the school's teaching community."
+intro: "Second Desk places U of T students as volunteer TAs at {school}. We're looking for passionate, driven U of T students who are committed to making a difference in education and supporting students, and who are excited to bring their energy into a real high school classroom{atSchool} (prior tutoring or teaching experience is always a nice bonus!). We encourage you to come in on a consistent, weekly basis, but the schedule is yours: help out whenever you can, get involved in the areas you care about, and be part of the school's teaching community."
 cards:
   - title: Your schedule, your way
     text: "There's no set minimum. We encourage a consistent, weekly schedule, but whether it's once a month or every day, what matters is that you're in the classroom."

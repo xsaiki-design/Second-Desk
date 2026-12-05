@@ -62,4 +62,6 @@ export const config = {
 };
 
 export const schoolName = 'John Polanyi Collegiate Institute';
+/** Short form used in a sentence, e.g. "a classroom at John Polanyi". */
+export const schoolShortName = 'John Polanyi';
 export const schoolDescription = 'a TDSB high school in Toronto';

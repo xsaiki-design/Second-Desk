@@ -2,7 +2,7 @@
 title: Become a TA
 description: Become a volunteer high school TA. Any passionate U of T student can join at any point in the semester and help out on a schedule that works for them.
 heading: Become a high school TA
-intro: "Any University of Toronto student can join as a volunteer TA at {school}, at any point in the semester. We're looking for passionate, driven students who are committed to making a difference in education and excited to support students and teachers. We encourage you to come in on a consistent, weekly basis, but the schedule, and how you want to be part of the Second Desk and school community, is yours. Help out whenever you can."
+intro: "Any University of Toronto student can join as a volunteer TA at {school}, at any point in the semester. We're looking for passionate, driven U of T students who are committed to making a difference in education and supporting students, and who are excited to bring their energy into a real high school classroom{atSchool} (prior tutoring or teaching experience is always a nice bonus!). We encourage you to come in on a consistent, weekly basis, but the schedule, and how you want to be part of the Second Desk and school community, is yours. Help out whenever you can."
 sections:
   roleHeading: The TA role
   rulesHeading: Ground rules every TA follows
@@ -29,7 +29,7 @@ faq:
   - question: Do I need teaching experience?
     answer: "It's a big plus, and we give strong preference to applicants with tutoring, teaching, coaching or other experience working with young people, so tell us about all of it on your application! If you're newer to teaching but passionate about helping students and our mission, we still want to hear from you. Our orientation and shadowing session at the school will walk you through everything, from classroom etiquette to how to work alongside teachers."
   - question: What's the time commitment?
-    answer: "There's no set minimum. What matters most is that you're in the classroom, whether that's once a month or every day. We encourage you to come in on a consistent, weekly basis, so your teacher and students know when to expect you, and to come in as often as you can. Before your first day in class, you'll also complete our orientation and a shadowing session at {theSchool}. Check the school calendar too: late start days and assembly days change the timetable."
+    answer: "We don’t enforce a rigid minimum-hour requirement. While we encourage volunteers to build a consistent, weekly routine to build strong relationships with students and teachers, how you participate in the Second Desk and {theSchool} community is up to you. Whether you can join us multiple times a week or drop in whenever your university schedule allows, we want you in the classroom making an impact at a pace that works for you. Before your first day in class, you'll also complete our orientation and a shadowing session at {theSchool}. Check the school calendar too: late start days and assembly days change the timetable."
   - question: What's the police check?
     answer: "Every TA needs a Level 3 Vulnerable Sector Check, which the TDSB requires before you set foot in the school, even for a visit or shadowing session. We'll walk you through the application step by step, so there's no guesswork."
   - question: Can I start mid-semester?
@@ -51,13 +51,14 @@ From there, you and your teacher figure out together how you want to work. Every
 - **Passion for Education:** A genuine drive to make a difference in students' learning, confidence, and academic growth.
 - **Love for Teaching & Support:** Patience and enthusiasm for working alongside teachers to mentor and support high school students in the classroom.
 - **Excitement for Community:** Eagerness to be an engaged, positive presence in the classroom environment at {theSchool} and the Second Desk team.
-- **Educational Experience (Preferred):** Prior tutoring, camp counseling, coaching, or classroom experience is a strong plus—though passion and reliability matter most.
+- **Educational Experience (A Plus!):** Prior tutoring, camp counseling, coaching, or classroom experience is a great bonus, but never a requirement if you bring strong initiative and care.
 
 ## Your schedule
 
+We don’t enforce a rigid minimum-hour requirement. While we encourage volunteers to build a consistent, weekly routine to build strong relationships with students and teachers, how you participate in the Second Desk and {theSchool} community is up to you. Whether you can join us multiple times a week or drop in whenever your university schedule allows, we want you in the classroom making an impact at a pace that works for you.
+
 - **Where:** {school}.
-- **How often:** there's no set minimum. We encourage a consistent, weekly schedule so your teacher and students know when to expect you, and we'd love you to come in as often as you can.
-- **The schedule is yours:** how much you do and how you want to be part of the Second Desk and school community is up to you. Help out whenever you can, teach across different subjects, and get involved in the areas you care about most.
+- **Extra sessions:** teachers welcome extra classroom support, so set up extra sessions through us or directly with your teacher, teach across different subjects, and get involved in the areas you care about most.
 - **Applying:** a short form, your resume, and a quick, friendly chat with the club.
 - **Before you start:** a Level 3 Vulnerable Sector Check (required by the TDSB before you set foot in the school), orientation, and a shadowing session at the school.
 - **Cost:** {vscCost}

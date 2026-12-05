@@ -6,11 +6,23 @@ This is the core idea behind Second Desk at U of T. Everything the club makes sh
 
 > **Join Our UofT Volunteer TA Program at John Polanyi!** Open to all passionate UofT students at any point in the semester, committed to making a difference in education and supporting students and teachers. We encourage volunteers to come in on a consistent, weekly basis, but the schedule, and how you want to be part of the Second Desk community and the community at John Polanyi, is yours. Help out whenever you can, as much as you're comfortable with, teach across different subjects, and get involved in the areas you care about most.
 
+## Recruitment & Autonomy Directive
+
+**Recruitment & Autonomy Directive:** Our primary goal is to bring passionate university students—with prior tutoring or teaching experience being a great plus—into John Polanyi Collegiate Institute classrooms, prioritizing genuine educational impact over strict hour quotas. Rather than enforcing a mandatory weekly minimum, we encourage TAs to build a consistent baseline routine and then empower them to shape their own involvement. Because teachers at John Polanyi actively welcome extra classroom support, our team should facilitate flexible scheduling—enabling volunteers to coordinate extra sessions through us or directly with teachers, step into different subjects, and take the initiative to support students in the areas they care about most.
+
+**How we describe the schedule** (use this paragraph on the website, forms and posters):
+
+> We don’t enforce a rigid minimum-hour requirement. While we encourage volunteers to build a consistent, weekly routine to build strong relationships with students and teachers, how you participate in the Second Desk and John Polanyi community is up to you. Whether you can join us multiple times a week or drop in whenever your university schedule allows, we want you in the classroom making an impact at a pace that works for you.
+
+**How we describe the TAs we're looking for** (use this sentence on the website, forms and posters):
+
+> We're looking for passionate, driven U of T students who are committed to making a difference in education and supporting students, and who are excited to bring their energy into a real high school classroom at John Polanyi (prior tutoring or teaching experience is always a nice bonus!).
+
 ## What it means in practice
 
 - **The priority is getting passionate students into classrooms.** Whether a TA comes in once a month or every day matters far less than that they're in.
 - **No mandatory minimum.** Never describe a required number of hours or periods. Encourage a consistent, weekly schedule and coming in as often as they can, as part of the John Polanyi and Second Desk community.
-- **The schedule is yours.** TAs help out on their own terms and do as much as they're comfortable with. Extra visits are worked out with their teacher, in whatever way suits the teacher.
+- **The schedule is yours.** TAs help out on their own terms and do as much as they're comfortable with. Extra sessions can be coordinated through the club or directly with teachers, in whatever way suits the teacher. The club's job is to make flexible scheduling easy.
 - **Open to every UofT student, at any time.** Intake is rolling. Never say there are application windows or deadlines.
 - **Initiative is welcome.** Encourage TAs to get to know teachers, work across different subjects, and get involved in the areas they care about most. Say this warmly, never as a requirement.
 - **Real help, and no one does it alone.** We're committed to real help for students, teachers and TAs. The club and fellow TAs support each other. Talk about what Second Desk does; don't compare it with other programs or routes.
@@ -35,7 +47,7 @@ Use one of these, word for word, wherever we describe what it takes to be a TA. 
 - **Passion for Education:** A genuine drive to make a difference in students' learning, confidence, and academic growth.
 - **Love for Teaching & Support:** Patience and enthusiasm for working alongside teachers to mentor and support high school students in the classroom.
 - **Excitement for Community:** Eagerness to be an engaged, positive presence in the John Polanyi Collegiate Institute classroom environment and the Second Desk team.
-- **Educational Experience (Preferred):** Prior tutoring, camp counseling, coaching, or classroom experience is a strong plus—though passion and reliability matter most.
+- **Educational Experience (A Plus!):** Prior tutoring, camp counseling, coaching, or classroom experience is a great bonus, but never a requirement if you bring strong initiative and care.
 
 **Version 2: Single Short Paragraph (to keep the form compact).** Used in the TA application form.
 
