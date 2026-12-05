@@ -4,7 +4,7 @@ This is the core idea behind Second Desk at U of T. Everything the club makes sh
 
 ## The pillar
 
-> **Join Our UofT Volunteer TA Program at John Polanyi!** Open to all UofT students at any point in the semester. Start with a minimum of just one fixed hour a week (one class period) to get your foot in the door and build a connection with a host teacher. From there, the schedule is yours: teachers at John Polanyi welcome extra TA support whenever you're free. Arrange additional classroom sessions directly with your teacher, teach across different subjects, and take the initiative to get involved in the areas you care about most.
+> **Join Our UofT Volunteer TA Program at John Polanyi!** Open to all UofT students at any point in the semester. Start with a minimum of just one fixed hour a week (one class period) to get your foot in the door and build a connection with a host teacher. From there, the schedule is yours: teachers at John Polanyi welcome extra TA support whenever you're free. Work out extra classroom visits with your teacher, in whatever way suits them, teach across different subjects, and take the initiative to get involved in the areas you care about most.
 
 ## What it means in practice
 

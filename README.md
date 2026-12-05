@@ -2,7 +2,7 @@
 
 ## Core pillar
 
-> **Join Our UofT Volunteer TA Program at John Polanyi!** Open to all UofT students at any point in the semester. Start with a minimum of just one fixed hour a week (one class period) to get your foot in the door and build a connection with a host teacher. From there, the schedule is yours: teachers at John Polanyi welcome extra TA support whenever you're free. Arrange additional classroom sessions directly with your teacher, teach across different subjects, and take the initiative to get involved in the areas you care about most.
+> **Join Our UofT Volunteer TA Program at John Polanyi!** Open to all UofT students at any point in the semester. Start with a minimum of just one fixed hour a week (one class period) to get your foot in the door and build a connection with a host teacher. From there, the schedule is yours: teachers at John Polanyi welcome extra TA support whenever you're free. Work out extra classroom visits with your teacher, in whatever way suits them, teach across different subjects, and take the initiative to get involved in the areas you care about most.
 
 All messaging about the club, including this site, the forms, posters, slides and emails, should start from this idea. Read [docs/core-pillars.md](docs/core-pillars.md) before writing or changing anything. It explains what the pillar means in practice and gives a checklist.
 
