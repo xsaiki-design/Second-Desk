@@ -42,7 +42,7 @@ faq:
 
 ## How it works with your teacher
 
-Once you're matched, we'll introduce you and your teacher by email, so you can talk about expectations, what the class is working on, and when you'll come in. After your Vulnerable Sector Check is through, you'll spend a shadowing session at the school and meet teachers and staff. Then, on your first day, you'll meet your teacher in person 10 minutes before class.
+Once you're matched, we'll introduce you and your teacher by email, so you can talk about expectations, what the class is working on, and when you'll come in. After your Vulnerable Sector Check is through, you'll spend a shadowing session at the school and meet teachers and staff. Then comes your practice session: your first day teaching, with a club officer there to support you. You'll meet your teacher in person 10 minutes before class.
 
 From there, you and your teacher figure out together how you want to work. Every teacher does it a little differently, so be flexible, follow their lead, and keep an eye out for students who could use more help. If you can't make it one day, email your teacher ahead of time.
 
@@ -60,7 +60,7 @@ We don’t enforce a rigid minimum-hour requirement. While we encourage voluntee
 - **Where:** {school}.
 - **Extra sessions:** teachers welcome extra classroom support, so set up extra sessions beyond your usual schedule through us or directly with your teacher, teach across different subjects, and get involved in the areas you care about most.
 - **Applying:** a short form, your resume, and a quick, friendly chat with the club.
-- **Before you start:** a Level 3 Vulnerable Sector Check (required by the TDSB before you set foot in the school), orientation, and a shadowing session at the school.
+- **Before you start:** a Level 3 Vulnerable Sector Check (required by the TDSB before you set foot in the school), orientation, our training materials (documents and videos about the school's layout, rules and expectations), and a shadowing session at the school. Your first day is a practice session, with a club officer there to support you.
 - **Cost:** {vscCost}
 
 What it's really about is being in the classroom: teaching students, working with teachers and educators, and making a difference in education on your own terms.

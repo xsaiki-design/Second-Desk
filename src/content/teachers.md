@@ -16,9 +16,9 @@ clearanceSteps:
   - An interview with the club
   - "A Level 3 Vulnerable Sector Check (required by the TDSB). No TA sets foot in the school without one."
   - Orientation
-  - Training materials
+  - "Training materials: documents and videos about the school's layout, rules and expectations"
   - A shadowing session at the school
-  - A practice session
+  - "A practice session: their first day teaching in your class, with a club officer there to support them"
 # The three teacher steps are edited in how-it-works.md (shared by both pages).
 ---
 

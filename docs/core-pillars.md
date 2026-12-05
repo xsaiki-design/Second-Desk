@@ -73,7 +73,7 @@ TAs make teachers' lives easier, never busier.
 
 1. **Email introduction.** The club introduces the TA and teacher by email, so they can talk about expectations, what the class is working on, and when the TA will come in.
 2. **Shadowing session.** After their Vulnerable Sector Check is through, the TA spends a session at the school: shadowing, meeting teachers and staff, and maybe doing some volunteer work.
-3. **First day.** The TA meets their teacher in person 10 minutes before class.
+3. **Practice session.** The TA's first day teaching, with a club officer there to support them. The TA meets their teacher in person 10 minutes before class.
 
 ## Checklist for anything new
 

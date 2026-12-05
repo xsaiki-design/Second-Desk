@@ -16,15 +16,15 @@ volunteerSteps:
   - title: Get a Level 3 Vulnerable Sector Check
     text: "Required by the TDSB before you set foot in the school, even for a visit. We'll walk you through every step."
   - title: Complete orientation
-    text: "Get comfortable with how the classroom works: what your role is (and isn't), how to support students, and how to collaborate effectively with teachers."
+    text: "Get comfortable with how the classroom works: what your role is (and isn't), how to support students, and how to collaborate effectively with teachers. You'll also get our training materials: documents and videos about the school's layout, rules and expectations."
   - title: Get matched with a teacher
     text: We'll pair you with a teacher whose classes line up with when you're free.
   - title: Get introduced by email
     text: "We'll connect you and your teacher by email, so you can talk about expectations, what the class is working on, and when you'll come in."
   - title: Shadowing session
     text: "Once your Vulnerable Sector Check is through, spend a session at the school: get the lay of the land, shadow a current TA, meet teachers and staff, and maybe lend a hand."
-  - title: Your first day
-    text: "Arrive a little early and sign in at the front office. You'll meet your teacher in person 10 minutes before class, and head in together."
+  - title: Practice session
+    text: "Your first day teaching, with a club officer there to support you. Arrive a little early and sign in at the front office. You'll meet your teacher in person 10 minutes before class, and head in together."
   - title: Make it your own
     text: "We encourage a consistent, weekly schedule so your teacher and students know when to expect you, but how often you come and how you want to be part of the community is yours. Come in as often as you can, teach across different subjects, and get involved in the areas you care about most."
 teacherSteps:
