@@ -7,9 +7,9 @@ cards:
   - title: Start with one hour a week
     text: A minimum of one fixed hour (one class period), same time each week. It's your foot in the door and your connection with a host teacher, not a cap.
   - title: Then the schedule is yours
-    text: Teachers welcome extra TA support whenever you're free. Arrange more sessions directly with your teacher, teach across different subjects, and get involved in the areas you care about most.
+    text: Teachers welcome extra TA support whenever you're free. Work out extra visits with your teacher, in whatever way suits them, teach across different subjects, and get involved in the areas you care about most.
   - title: Training and support
-    text: Orientation and an intro session at the school get you ready.
+    text: Orientation and a shadowing day at the school get you ready.
 statsHeading: So far
 statLabels:
   volunteersPlaced: TAs placed
