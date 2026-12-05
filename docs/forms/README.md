@@ -33,24 +33,24 @@ Add these questions in this exact order, with these exact choices. Use the quest
 4. Phone number (Text, optional). Subtitle: "Only used to reach you about your placement."
 5. Program and year of study (Text, required). Subtitle: "For example: Life Sciences, 2nd year"
 6. Are you a member of Second Desk? (Choice, required): Yes / Not yet, but I'll join
-7. When could you come in? (Likert, required). Statements (rows): Monday / Tuesday / Wednesday / Thursday / Friday. Options (columns): Not available / Morning / Afternoon / Either. Subtitle: "Mark every time that could work. We encourage a consistent, weekly schedule, and the more times you mark, the easier it is to match you. Tip: if you'd like to stay with one class and one teacher, choose mornings, since afternoon classes rotate."
-8. How often will you aim to come in? (Choice, required): Multiple times a week / Once a week / Biweekly (every two weeks) / Other. Subtitle: "There's no wrong answer and no set minimum: what matters most is that you're in the classroom. We encourage a consistent schedule so your teacher and students know when to expect you, and the more you're around, the more students know they can count on you. If you choose Other, tell us more in the last question."
-9. Which subjects are you comfortable helping with? (Choice, multiple answers allowed, required): Math / Sciences (biology, chemistry, physics) / English / French / Social sciences (history, geography, civics) / Computer science / Arts / Other
-10. Tell us about your tutoring, teaching, coaching or other experience working with young people. (Long answer, required). Subtitle: "Paid or volunteer, formal or informal: it all counts, and we give strong preference to teaching experience. If you're newer to this, tell us what draws you to it."
-11. Link to your resume (Text, required). Subtitle: "Save your resume as a PDF in OneDrive or Google Drive, set sharing to 'Anyone with the link can view', and paste the link here."
-12. Why would you like to be a high school TA? (Long answer, required). Subtitle: "Tell us what excites you about working with students and teachers. This matters more to us than anything else on the form."
-13. What's something in education you'd want to change for the better, or something you've seen work really well? (Long answer, required). Subtitle: "Pick whichever speaks to you: a problem you'd want to help solve, something that inspired you, or something you've seen work. It could be from a classroom, your own high school, or the system as a whole. Tell us why it matters to you and what you'd do or build on. There's no right answer, and a few sentences is plenty."
-14. Do you already have a Level 3 Vulnerable Sector Check? (Choice, required): Yes, and it's on file with the TDSB / Yes, but it isn't on file with the TDSB / No, not yet / Not sure. Subtitle: "It's required by the TDSB. If you don't have one, we'll walk you through it."
-15. Before you set foot in the school, you'll need a Level 3 Vulnerable Sector Check. You'll also complete orientation and a shadowing session at the school, and sign the code of conduct at orientation. As a TA, you follow the teacher's lead, are never alone with a student, have no personal contact or social media with students, keep student information confidential, and tell the teacher right away if a student says something worrying. Do you agree? (Choice, required): I agree
-16. If you can't make it on a day you planned to come in, will you email your teacher ahead of time? (Choice, required): Yes. Subtitle: "Your teacher's email comes with your introduction."
-17. Anything else you'd like us to know? (Long answer, optional)
+7. How often do you aim to volunteer in the classroom? (Choice, required): Multiple times per week (2+ days/week) / Once a week (consistent weekly schedule) / Biweekly (every other week) / Once or twice a month / Flexible / Drop-in (varies depending on my university schedule and exam periods). Subtitle: "Note: There is no mandatory minimum commitment. We encourage volunteers to aim for a consistent weekly schedule when possible, as regular visits help build stronger connections with students—but you are welcome to contribute as often as your schedule comfortably allows."
+8. What days of the week generally work best? (Choose all that apply) (Choice, multiple answers allowed, optional): Monday / Tuesday / Wednesday / Thursday / Friday
+9. Which days of the week or times of day generally work best for you, and how consistent do you expect your schedule to be this semester? (Text, optional). Subtitle: "Helpful for logistics. For example: "Free Tuesday/Thursday mornings most weeks, except midterms" or "Can commit to every Wednesday afternoon." Any notes on commitment are welcome too. Tip: if you'd like to stay with one class and one teacher, mornings work best, since afternoon classes rotate."
+10. Which subjects are you comfortable helping with? (Choice, multiple answers allowed, required): Math / Sciences (biology, chemistry, physics) / English / French / Social sciences (history, geography, civics) / Computer science / Arts / Other
+11. Tell us about your tutoring, teaching, coaching or other experience working with young people. (Long answer, required). Subtitle: "Paid or volunteer, formal or informal: it all counts, and we give strong preference to teaching experience. If you're newer to this, tell us what draws you to it."
+12. Link to your resume (Text, required). Subtitle: "Save your resume as a PDF in OneDrive or Google Drive, set sharing to 'Anyone with the link can view', and paste the link here."
+13. Why would you like to be a high school TA? (Long answer, required). Subtitle: "Tell us what excites you about working with students and teachers. This matters more to us than anything else on the form."
+14. What's something in education you'd want to change for the better, or something you've seen work really well? (Long answer, required). Subtitle: "Pick whichever speaks to you: a problem you'd want to help solve, something that inspired you, or something you've seen work. It could be from a classroom, your own high school, or the system as a whole. Tell us why it matters to you and what you'd do or build on. There's no right answer, and a few sentences is plenty."
+15. Do you already have a Level 3 Vulnerable Sector Check? (Choice, required): Yes, and it's on file with the TDSB / Yes, but it isn't on file with the TDSB / No, not yet / Not sure. Subtitle: "It's required by the TDSB. If you don't have one, we'll walk you through it."
+16. Before you set foot in the school, you'll need a Level 3 Vulnerable Sector Check. You'll also complete orientation and a shadowing session at the school, and sign the code of conduct at orientation. As a TA, you follow the teacher's lead, are never alone with a student, have no personal contact or social media with students, keep student information confidential, and tell the teacher right away if a student says something worrying. Do you agree? (Choice, required): I agree
+17. If you can't make it on a day you planned to come in, will you email your teacher ahead of time? (Choice, required): Yes. Subtitle: "Your teacher's email comes with your introduction."
+18. Anything else you'd like us to know? (Long answer, optional)
 ```
 
 **Check after Copilot drafts it:**
-- **Q7 is a Likert question.** If Copilot made it a plain choice question, delete it and add **+ Add new → ⌄ → Likert**, with the 5 days as statements and the 4 options as columns.
-- Q9 allows **multiple answers**. Q10, Q12, Q13 and Q17 have **Long answer** on.
-- **Required** is on for every question except 2, 4 and 17.
-- **Q11 is a link, not a file upload.** Microsoft Forms only allows file uploads when people must sign in, and this form is open to anyone, so applicants paste a link to their resume instead.
+- Q8 and Q10 allow **multiple answers**. Q11, Q13, Q14 and Q18 have **Long answer** on. Q9 is a short answer.
+- **Required** is on for every question except 2, 4, 8, 9 and 18.
+- **Q12 is a link, not a file upload.** Microsoft Forms only allows file uploads when people must sign in, and this form is open to anyone, so applicants paste a link to their resume instead.
 - Every subtitle is there (question **⋯ → Subtitle**).
 
 **Settings (⋯ → Settings):**
@@ -60,9 +60,9 @@ Add these questions in this exact order, with these exact choices. Use the quest
 - Customize thank you message:
   > Thanks for applying to Second Desk! We review every application and will be in touch by email to set up a short, friendly chat so we can hear what excites you about teaching and working with students. After that, we'll walk you through your Vulnerable Sector Check and orientation. Questions? Email [PLACEMENTS EMAIL].
 
-**Reading Q13:** strong answers name something specific, say who it affects, and suggest something concrete (or explain *why* something worked and how they'd build on it).
+**Reading Q14:** strong answers name something specific, say who it affects, and suggest something concrete (or explain *why* something worked and how they'd build on it).
 
-**What we're looking for** (see the [second core pillar](../core-pillars.md)): passion is the one real requirement. We want TAs who are excited about the role, excited to work with students and teachers, and willing to grow and teach. Give strong preference to teaching experience (Q10 and the resume), but don't turn away someone passionate who is newer to it.
+**What we're looking for** (see the [second core pillar](../core-pillars.md)): passion is the one real requirement. We want TAs who are excited about the role, excited to work with students and teachers, and willing to grow and teach. Give strong preference to teaching experience (Q11 and the resume), but don't turn away someone passionate who is newer to it.
 
 **For the short chat** (10 to 15 minutes, friendly, not an interview panel): check the UofT email, then ask:
 - *"What made you want to do this?"* Listen for real excitement about students and teaching.
