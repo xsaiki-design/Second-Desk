@@ -21,7 +21,7 @@ groundRules:
   - Keep student information confidential.
   - Dress appropriately and be on time.
   - "If you can't make it, email your teacher ahead of time."
-  - Be careful in conversations, since things are easily taken out of context.
+  - Be careful in conversations with students, since things are easily taken out of context.
   - Tell the teacher right away if a student says something worrying.
 faq:
   - question: What are you looking for in a TA?
