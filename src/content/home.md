@@ -17,6 +17,6 @@ statLabels:
   teachers: teachers supported
 sections:
   openHeading: Join at any point in the semester
-  openText: Applications are open to every University of Toronto student, all year. See how it works, from applying to your first class.
+  openText: "Applications are open to every University of Toronto student, all year. If you're excited to work with students and teachers, we'd love to meet you. See how it works, from applying to your first class."
   openLink: How it works
 ---

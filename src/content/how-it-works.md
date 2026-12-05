@@ -12,7 +12,7 @@ volunteerSteps:
   - title: Join the club
     text: Become a member of Second Desk and opt into the high school TA program whenever you're ready.
   - title: Apply
-    text: Fill out a quick form so we can get to know you, your interests, and when you're free.
+    text: "Fill out a quick form and send your resume, then have a short, friendly chat with us. We want to hear what excites you about teaching and working with students, and about any teaching experience you have."
   - title: Get a Level 3 Vulnerable Sector Check
     text: Required by the TDSB before stepping into a classroom. We'll walk you through every step.
   - title: Complete orientation

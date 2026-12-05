@@ -2,13 +2,13 @@
 title: Become a TA
 description: Become a volunteer high school TA. Start with a minimum of one hour a week with a host teacher, then the schedule is yours. Any U of T student can join at any point in the semester.
 heading: Become a high school TA
-intro: "Any University of Toronto student can join as a volunteer TA at {school}, at any point in the semester. Start with a minimum of one fixed hour a week (one class period) to get your foot in the door and build a connection with a host teacher. From there, the schedule is yours: teachers welcome extra TA support whenever you're free, so you can teach across different subjects and get involved in the areas you care about most."
+intro: "Any University of Toronto student can join as a volunteer TA at {school}, at any point in the semester. Start with a minimum of one fixed hour a week (one class period) to get your foot in the door and build a connection with a host teacher. From there, the schedule is yours: teachers welcome extra TA support whenever you're free, so you can teach across different subjects and get involved in the areas you care about most. We're looking for passionate, driven TAs who are excited to work with students and teachers."
 sections:
   roleHeading: The TA role
   rulesHeading: Ground rules every TA follows
   faqHeading: Common questions
   applyHeading: Ready to jump in?
-  applyText: Applications are open at any point in the semester.
+  applyText: "Applications are open at any point in the semester. Have your resume ready: after you apply, we'll set up a short, friendly chat to get to know you."
   signInNote: Open to all U of T students. No sign-in needed; just use your U of T email.
   stepsLink: See every step, from applying to your first class
 groundRules:
@@ -20,8 +20,10 @@ groundRules:
   - Be careful in conversations, since things are easily taken out of context.
   - Tell the teacher right away if a student says something worrying.
 faq:
+  - question: What are you looking for in a TA?
+    answer: "Passion above all. We're looking for TAs who are excited about the role, excited to work with students and teachers, and eager to grow and teach. If you light up when you help someone finally get it, you'll fit right in. To apply, you'll fill out a short form and send your resume, then we'll have a quick, friendly chat to hear what excites you about teaching."
   - question: Do I need teaching experience?
-    answer: "Not at all. Our orientation and in-person intro session at the school will walk you through everything you need to know, from classroom etiquette to how to work alongside teachers. That said, if you do have tutoring or teaching experience, definitely let us know on your application!"
+    answer: "It's a big plus, and we give strong preference to applicants with tutoring, teaching, coaching or other experience working with young people, so tell us about all of it on your application! If you're newer to teaching but passionate about helping students and our mission, we still want to hear from you. Our orientation and intro session at the school will walk you through everything, from classroom etiquette to how to work alongside teachers."
   - question: What's the time commitment?
     answer: "The minimum is just one fixed hour a week (one class period) at the same time each week, plus transit to the school. Before your first day in class, you'll also complete our orientation and an intro session at {theSchool}. That hour gets your foot in the door and builds your connection with a host teacher. From there, the schedule is yours: teachers welcome extra TA support whenever you're free, so you can arrange more sessions directly with your teacher, teach across different subjects, and get involved in the areas you care about most."
   - question: What's the police check?
@@ -45,6 +47,8 @@ From then on, it's a working relationship. Keep talking with your teacher about 
 - **Where:** {school}.
 - **Your minimum:** one fixed hour a week (one class period), at the same time each week. It gets your foot in the door and builds your connection with a host teacher.
 - **Beyond the hour, the schedule is yours:** teachers welcome extra TA support whenever you're free. Arrange more classroom sessions directly with your teacher, teach across different subjects, and get involved in the areas you care about most.
+- **Who we're looking for:** passionate, driven U of T students who are excited to work with students and teachers and willing to grow and teach. Teaching experience is a big plus.
+- **Applying:** a short form, your resume, and a quick, friendly chat with the club.
 - **Before you start:** a Level 3 Vulnerable Sector Check (required by the TDSB), orientation, and an intro session at the school.
 - **Cost:** {vscCost}
 

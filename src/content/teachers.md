@@ -2,7 +2,7 @@
 title: For teachers
 description: Request a U of T student TA for any class and period. Club officers match TAs to your request and introduce them before their first visit.
 heading: For teachers
-intro: Want more help in the room? Second Desk connects you with U of T students who want to help teach your students and work with you as part of your school's teaching community. You lead; they work alongside you.
+intro: Want more help in the room? Second Desk connects you with passionate U of T students who are excited to help teach your students and work with you as part of your school's teaching community. You lead; they work alongside you.
 sections:
   stepsHeading: How requesting works
   workingHeading: Working together

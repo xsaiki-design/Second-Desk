@@ -15,6 +15,6 @@ Each TA works directly with a host teacher, and together they decide when the TA
 
 ## Mission
 
-Get university students in the door of a high school and make them part of its teaching community: teaching students, working with teachers and educators, and helping address the educational issues students face. Every TA starts with a minimum of one fixed hour a week to build a connection with a host teacher. From there, the schedule is theirs.
+Get university students in the door of a high school and make them part of its teaching community: teaching students, working with teachers and educators, and helping address the educational issues students face. Every TA starts with a minimum of one fixed hour a week to build a connection with a host teacher. From there, the schedule is theirs. We look for passionate, driven TAs who are excited to work with students and teachers and eager to grow, with a strong preference for those who bring teaching experience.
 
 Our TAs volunteer at {school}.
