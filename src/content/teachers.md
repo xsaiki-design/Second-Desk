@@ -18,4 +18,4 @@ Your TA is there to support you and your students, in whatever way works for you
 
 We encourage every TA to come in on a consistent, weekly basis, and as often as they can. If you'd like them in another class, period or subject, just let them know whenever it's convenient. If a TA can't make it, they'll email you ahead of time.
 
-TAs are never alone with students. If that ever happens, please let the principal know.
+TAs are never alone with students.

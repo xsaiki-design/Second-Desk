@@ -15,6 +15,6 @@ Each TA works directly with a host teacher, and together they decide when the TA
 
 ## Mission
 
-Get university students in the door of a high school and make them part of its teaching community: teaching students, working with teachers and educators, and helping address the educational issues students face. What matters most is getting passionate students into classrooms, whether they come in once a month or every day. We look for passionate, driven TAs who are excited to work with students and teachers and eager to grow, with a strong preference for those who bring teaching experience.
+Get university students in the door of a high school and make them part of its teaching community: teaching students, working with teachers and educators, and helping address the educational issues students face. What matters most is getting passionate students into classrooms, whether they come in once a month or every day. We look for passionate, driven TAs who are excited to work with students and teachers and eager to grow. Teaching experience isn't required, but it's a big plus.
 
 Our TAs volunteer at {school}.
